@@ -1,0 +1,9 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/results/gate0_20260620_123118",
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/results/gate0_20260620_123118/summary.csv",
+  "num_result_files": 41,
+  "verdict": "Gate0-FAIL",
+  "reason": "Accuracy-first gate failed; mechanism metrics cannot justify continuation.",
+  "mean_delta_acc_pp": 0.011515719951020001,
+  "next_command": null
+}

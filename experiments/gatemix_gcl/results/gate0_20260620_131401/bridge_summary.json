@@ -1,0 +1,10 @@
+{
+  "results_dir": "experiments/gatemix_gcl/results/gate0_20260620_131401",
+  "summary_csv": "experiments/gatemix_gcl/results/gate0_20260620_131401/summary.csv",
+  "num_result_files": 119,
+  "verdict": "Gate0-FAIL",
+  "reason": "Accuracy-first gate failed or node-wise gate did not beat capacity/global-mix controls.",
+  "mean_delta_vs_base_pp": -2.1383317085834497,
+  "hetero_mean_delta_vs_base_pp": 3.4886678351337843,
+  "next_command": "[$idea-discovery](/root/aris_repo/skills/skills-codex/idea-discovery/SKILL.md) GCL 小补丁路线 Gate 0 失败后，切换到新的图节点分类正向方法 idea，不再继续 GateMix 诊断/负结果补充。"
+}

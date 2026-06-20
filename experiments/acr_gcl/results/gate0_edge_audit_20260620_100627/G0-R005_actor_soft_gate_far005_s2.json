@@ -1,0 +1,179 @@
+{
+  "dataset": "actor",
+  "variant": "acr_min",
+  "split_id": 2,
+  "seed": 2,
+  "num_nodes": 7600,
+  "original_edges": 53318,
+  "candidate_edges": 254230,
+  "semantic_edges": 40936,
+  "far_edges": 7834,
+  "suspicious_edges": 22083,
+  "effective_fusion_alpha": 0.6523444652557373,
+  "teacher_overlap": 0.0016782362945377827,
+  "far_mode": "mutual_x",
+  "sem_select_mode": "soft_gate",
+  "tau_soft": 0.7,
+  "avg_semantic_degree": 5.386315789473684,
+  "avg_far_degree": 1.0307894736842105,
+  "diagnostic_only_uses_labels": true,
+  "original_label_consistency": 0.2167373150587082,
+  "original_cross_class_rate": 0.7832626849412918,
+  "original_source_degree_by_class": [
+    7.130128860473633,
+    6.751682758331299,
+    6.714724063873291,
+    7.478787899017334,
+    6.966921329498291
+  ],
+  "original_source_edge_count_by_class": [
+    6082,
+    9027,
+    10945,
+    13574,
+    13690
+  ],
+  "original_source_degree_cv": 0.039847299456596375,
+  "original_source_degree_max_min_ratio": 1.1137893199920654,
+  "original_empty_source_class_count": 0,
+  "semantic_label_consistency": 0.2434043437242508,
+  "semantic_cross_class_rate": 0.7565956562757492,
+  "semantic_source_degree_by_class": [
+    7.079718589782715,
+    6.524308204650879,
+    6.141104221343994,
+    4.861156940460205,
+    3.735877752304077
+  ],
+  "semantic_source_edge_count_by_class": [
+    6039,
+    8723,
+    10010,
+    8823,
+    7341
+  ],
+  "semantic_source_degree_cv": 0.21366149187088013,
+  "semantic_source_degree_max_min_ratio": 1.8950616121292114,
+  "semantic_empty_source_class_count": 0,
+  "far_label_consistency": 0.27801889181137085,
+  "far_cross_class_rate": 0.7219811081886292,
+  "far_source_degree_by_class": [
+    1.1934349536895752,
+    1.1817501783370972,
+    1.1730061769485474,
+    1.0060606002807617,
+    0.7623409628868103
+  ],
+  "far_source_edge_count_by_class": [
+    1018,
+    1580,
+    1912,
+    1826,
+    1498
+  ],
+  "far_source_degree_cv": 0.15558932721614838,
+  "far_source_degree_max_min_ratio": 1.5654871463775635,
+  "far_empty_source_class_count": 0,
+  "candidate_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 3983,
+      "label_consistency": 0.1965854912996292
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 57620,
+      "label_consistency": 0.21176674962043762
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 114692,
+      "label_consistency": 0.2286994755268097
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 72343,
+      "label_consistency": 0.24223490059375763
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 5592,
+      "label_consistency": 0.24445636570453644
+    }
+  ],
+  "semantic_pre_limit_edges": 27908,
+  "semantic_pre_limit_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 22316,
+      "label_consistency": 0.2504033148288727
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 5592,
+      "label_consistency": 0.24445636570453644
+    }
+  ],
+  "run_id": "G0-R005_actor_soft_gate_far005_s2",
+  "run_group": "G0-R005_actor_acr",
+  "config_name": "soft_gate_far005",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset actor --split_id 2 --seed 2 --variant acr_min --fusion_alpha_mode adaptive_global --sem_select_mode soft_gate --tau_soft 0.7 --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/G0-R005_actor_soft_gate_far005_s2.json --device cuda:0 --run_id G0-R005_actor_soft_gate_far005_s2",
+  "stdout_tail": "    {\n      \"bin\": 4,\n      \"score_range\": [\n        0.8,\n        1.0\n      ],\n      \"edge_count\": 5592,\n      \"label_consistency\": 0.24445636570453644\n    }\n  ],\n  \"semantic_pre_limit_edges\": 27908,\n  \"semantic_pre_limit_soft_score_bins\": [\n    {\n      \"bin\": 0,\n      \"score_range\": [\n        0.0,\n        0.2\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 1,\n      \"score_range\": [\n        0.2,\n        0.4\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 2,\n      \"score_range\": [\n        0.4,\n        0.6\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 3,\n      \"score_range\": [\n        0.6,\n        0.8\n      ],\n      \"edge_count\": 22316,\n      \"label_consistency\": 0.2504033148288727\n    },\n    {\n      \"bin\": 4,\n      \"score_range\": [\n        0.8,\n        1.0\n      ],\n      \"edge_count\": 5592,\n      \"label_consistency\": 0.24445636570453644\n    }\n  ],\n  \"run_id\": \"G0-R005_actor_soft_gate_far005_s2\"\n}",
+  "wall_sec": 7.019568894058466
+}

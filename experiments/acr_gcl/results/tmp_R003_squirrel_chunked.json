@@ -1,0 +1,13 @@
+{
+  "dataset": "squirrel",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 5201,
+  "original_edges": 396706,
+  "candidate_edges": 532990,
+  "semantic_edges": 17080,
+  "suspicious_edges": 24544,
+  "semantic_label_consistency": 0.42669788002967834,
+  "avg_semantic_degree": 3.2839838492597577,
+  "run_id": "manual"
+}

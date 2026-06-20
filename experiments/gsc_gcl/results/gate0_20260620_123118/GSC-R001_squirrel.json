@@ -1,0 +1,19 @@
+{
+  "mode": "data_sanity",
+  "dataset": "squirrel",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 5201,
+  "num_edges": 396706,
+  "num_features": 2089,
+  "num_classes": 5,
+  "train_size": 2496,
+  "val_size": 1664,
+  "test_size": 1041,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "GSC-R001_squirrel",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/gsc_gcl_pilot.py --mode data_sanity --dataset squirrel --split_id 0 --seed 0 --output /root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/results/gate0_20260620_123118/GSC-R001_squirrel.json --device cuda:0 --run_id GSC-R001_squirrel",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"squirrel\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 5201,\n  \"num_edges\": 396706,\n  \"num_features\": 2089,\n  \"num_classes\": 5,\n  \"train_size\": 2496,\n  \"val_size\": 1664,\n  \"test_size\": 1041,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"GSC-R001_squirrel\"\n}",
+  "wall_sec": 4.568394253030419
+}

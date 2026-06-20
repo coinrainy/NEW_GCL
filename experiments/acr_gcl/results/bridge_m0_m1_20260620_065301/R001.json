@@ -1,0 +1,18 @@
+{
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "train_size": 270,
+  "val_size": 270,
+  "test_size": 2168,
+  "edge_drop": 0.0,
+  "run_id": "R001",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode data_sanity --dataset cora --split_id 0 --seed 0 --output experiments/acr_gcl/results/bridge_m0_m1_20260620_065301/R001.json --device cuda:0 --run_id R001",
+  "stdout_tail": "{\n  \"dataset\": \"cora\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2708,\n  \"num_edges\": 10556,\n  \"num_features\": 1433,\n  \"num_classes\": 7,\n  \"train_size\": 270,\n  \"val_size\": 270,\n  \"test_size\": 2168,\n  \"edge_drop\": 0.0,\n  \"run_id\": \"R001\"\n}",
+  "wall_sec": 6.152844578027725
+}

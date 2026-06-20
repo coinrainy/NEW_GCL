@@ -1,0 +1,11 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/rawsafe_trail/results/gate0_20260620_144503",
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/rawsafe_trail/results/gate0_20260620_144503/summary.csv",
+  "num_result_files": 183,
+  "verdict": "Gate0-FAIL",
+  "reason": "Strict Gate0 failed: mean vs direct best -22.622 pp < +1.0; only 1/5 datasets within -0.3 pp of direct best; Actor raw-safe condition failed (-1.272 pp)",
+  "mean_delta_vs_direct_best_pp": -22.62178407386441,
+  "mean_delta_vs_ssl_best_pp": 5.869528031669114,
+  "mean_delta_vs_learned_prop_pp": 13.796090230170165,
+  "next_command": "[$idea-discovery](/root/aris_repo/skills/skills-codex/idea-discovery/SKILL.md) RawSafe TRAIL-SSL Gate 0 失败后，停止该路线并切换到新的图节点分类正向方法 idea。"
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "data_sanity",
+  "dataset": "chameleon",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2277,
+  "num_edges": 62742,
+  "num_features": 2325,
+  "num_classes": 5,
+  "train_size": 1092,
+  "val_size": 729,
+  "test_size": 456,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "PROBESKETCH-M1_SANITY_chameleon_s0",
+  "uses_labels_for_training": false,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python3 /root/autodl-tmp/NEW_GCL/experiments/probesketch_ssl/probesketch_ssl_pilot.py --mode data_sanity --dataset chameleon --split_id 0 --seed 0 --output experiments/probesketch_ssl/results/gate0_20260621_m1/PROBESKETCH-M1_SANITY_chameleon_s0.json --device cuda:0 --run_id PROBESKETCH-M1_SANITY_chameleon_s0",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"chameleon\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2277,\n  \"num_edges\": 62742,\n  \"num_features\": 2325,\n  \"num_classes\": 5,\n  \"train_size\": 1092,\n  \"val_size\": 729,\n  \"test_size\": 456,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"PROBESKETCH-M1_SANITY_chameleon_s0\",\n  \"uses_labels_for_training\": false\n}",
+  "wall_sec": 5.952841833233833
+}

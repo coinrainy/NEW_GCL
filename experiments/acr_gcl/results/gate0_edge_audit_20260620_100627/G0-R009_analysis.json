@@ -1,0 +1,56 @@
+{
+  "run_id": "G0-R009",
+  "scope": "Gate 0 offline edge-quality audit only: G0-R004 to G0-R009",
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627",
+  "num_runs": 42,
+  "completed": 42,
+  "dataset_verdicts": {
+    "actor": {
+      "original_label_consistency_mean": 0.2167373150587082,
+      "highest_purity_control_config_diagnostic": "single_x",
+      "highest_purity_control_semantic_label_consistency_mean": 0.23966844379901886,
+      "highest_purity_acr_config_diagnostic": "soft_gate_far005",
+      "highest_purity_acr_semantic_label_consistency_mean": 0.24320578575134277,
+      "best_acr_minus_original": 0.026468470692634583,
+      "best_acr_minus_best_control": 0.0035373419523239136,
+      "highest_purity_control_avg_semantic_degree_mean": 15.811315789473683,
+      "best_acr_avg_semantic_degree_mean": 5.35842105263158,
+      "best_acr_degree_cv_mean": 0.2161711702744166
+    },
+    "chameleon": {
+      "original_label_consistency_mean": 0.229925736784935,
+      "highest_purity_control_config_diagnostic": "single_g",
+      "highest_purity_control_semantic_label_consistency_mean": 0.5359588066736857,
+      "highest_purity_acr_config_diagnostic": "soft_gate_far005",
+      "highest_purity_acr_semantic_label_consistency_mean": 0.5860628883043925,
+      "best_acr_minus_original": 0.35613715151945746,
+      "best_acr_minus_best_control": 0.05010408163070679,
+      "highest_purity_control_avg_semantic_degree_mean": 12.699165568730786,
+      "best_acr_avg_semantic_degree_mean": 10.336700336700337,
+      "best_acr_degree_cv_mean": 0.06930297364791234
+    }
+  },
+  "proxy_correlations_spearman": {
+    "teacher_overlap": {
+      "spearman": 0.7444099481007898,
+      "n": 18
+    },
+    "effective_fusion_alpha": {
+      "spearman": -0.8596963459784615,
+      "n": 18
+    },
+    "avg_semantic_degree": {
+      "spearman": -0.5929400118844844,
+      "n": 18
+    },
+    "semantic_source_degree_cv": {
+      "spearman": -0.589332031381479,
+      "n": 18
+    },
+    "candidate_bin4_fraction": {
+      "spearman": 0.7960526814756083,
+      "n": 18
+    }
+  },
+  "note": "所有 label consistency 只用于离线诊断，不参与边构造、训练或配置自动选择。"
+}

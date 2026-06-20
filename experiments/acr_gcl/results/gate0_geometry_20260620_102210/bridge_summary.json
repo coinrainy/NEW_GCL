@@ -1,0 +1,11 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210",
+  "scope": "Gate 0 G0-R010 to G0-R015 only; no G0-R016+, no M2/M3 main experiments",
+  "num_runs": 30,
+  "completed": 30,
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210/summary.csv",
+  "history_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210/history.csv",
+  "group_summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210/group_summary.csv",
+  "analysis_json": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210/G0-R010_to_G0-R015_analysis.json",
+  "squirrel_reference": "deferred_by_user_scope"
+}

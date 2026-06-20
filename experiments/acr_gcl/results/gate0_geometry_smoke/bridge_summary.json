@@ -1,0 +1,11 @@
+{
+  "results_dir": "experiments/acr_gcl/results/gate0_geometry_smoke",
+  "scope": "Gate 0 G0-R010 to G0-R015 only; no G0-R016+, no M2/M3 main experiments",
+  "num_runs": 10,
+  "completed": 10,
+  "summary_csv": "experiments/acr_gcl/results/gate0_geometry_smoke/summary.csv",
+  "history_csv": "experiments/acr_gcl/results/gate0_geometry_smoke/history.csv",
+  "group_summary_csv": "experiments/acr_gcl/results/gate0_geometry_smoke/group_summary.csv",
+  "analysis_json": "experiments/acr_gcl/results/gate0_geometry_smoke/G0-R010_to_G0-R015_analysis.json",
+  "squirrel_reference": "deferred_by_user_scope"
+}

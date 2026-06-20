@@ -1,0 +1,227 @@
+{
+  "run_id": "G0-R015_chameleon_soft_gate_soft_gate_far005_s0",
+  "dataset": "chameleon",
+  "variant": "acr_min",
+  "split_id": 0,
+  "seed": 0,
+  "epochs": 5,
+  "edge_drop": 0.0,
+  "device": "cuda:0",
+  "num_nodes": 2277,
+  "num_edges": 62742,
+  "num_features": 2325,
+  "num_classes": 5,
+  "candidate_edges": 119540,
+  "semantic_edges": 23524,
+  "far_edges": 4374,
+  "suspicious_edges": 6188,
+  "effective_fusion_alpha": 0.23504464328289032,
+  "teacher_overlap": 0.04665018245577812,
+  "far_mode": "mutual_x",
+  "sem_select_mode": "soft_gate",
+  "tau_soft": 0.7,
+  "lambda_far": 0.05,
+  "lambda_far_mode": "fixed",
+  "effective_lambda_far": 0.05,
+  "self_confirmation_rate": 0.5080768465995789,
+  "diagnostic_only_uses_labels": true,
+  "final_loss": 10.342111587524414,
+  "final_loss_node": 8.411579132080078,
+  "final_loss_sem": 7.720748424530029,
+  "final_loss_far": 7.727659225463867,
+  "min_loss": 10.342111587524414,
+  "elapsed_sec": 0.23889260739088058,
+  "val_acc": 0.3292181069958848,
+  "test_acc": 0.2894736842105263,
+  "test_macro_f1": 0.18707794254022275,
+  "original_label_consistency": 0.229925736784935,
+  "original_cross_class_rate": 0.770074263215065,
+  "original_source_degree_by_class": [
+    21.9407901763916,
+    24.763044357299805,
+    27.322296142578125,
+    26.506717681884766,
+    39.1705436706543
+  ],
+  "original_source_edge_count_by_class": [
+    10005,
+    11391,
+    12377,
+    13810,
+    15159
+  ],
+  "original_source_degree_cv": 0.21152199804782867,
+  "original_source_degree_max_min_ratio": 1.7852840423583984,
+  "original_empty_source_class_count": 0,
+  "semantic_label_consistency": 0.5853596329689026,
+  "semantic_cross_class_rate": 0.4146403670310974,
+  "semantic_source_degree_by_class": [
+    9.559210777282715,
+    11.436956405639648,
+    9.761589050292969,
+    10.877159118652344,
+    9.857881546020508
+  ],
+  "semantic_source_edge_count_by_class": [
+    4359,
+    5261,
+    4422,
+    5667,
+    3815
+  ],
+  "semantic_source_degree_cv": 0.07082244753837585,
+  "semantic_source_degree_max_min_ratio": 1.1964330673217773,
+  "semantic_empty_source_class_count": 0,
+  "far_label_consistency": 0.19250114262104034,
+  "far_cross_class_rate": 0.8074988573789597,
+  "far_source_degree_by_class": [
+    2.3837718963623047,
+    2.132608652114868,
+    2.348785877227783,
+    1.4625719785690308,
+    1.2403100728988647
+  ],
+  "far_source_edge_count_by_class": [
+    1087,
+    981,
+    1064,
+    762,
+    480
+  ],
+  "far_source_degree_cv": 0.24679136276245117,
+  "far_source_degree_max_min_ratio": 1.921916127204895,
+  "far_empty_source_class_count": 0,
+  "final_embedding_knn_label_purity": 0.5597859621047974,
+  "final_embedding_knn_cross_class_rate": 0.44021403789520264,
+  "final_cosine_same_label_mean": 0.7277595400810242,
+  "final_cosine_diff_label_mean": 0.6914363503456116,
+  "final_cosine_gap": 0.0363231897354126,
+  "final_semantic_endpoint_same_edge_cosine_mean": 0.981334924697876,
+  "final_semantic_endpoint_diff_edge_cosine_mean": 0.9395885467529297,
+  "final_semantic_endpoint_edge_cosine_gap": 0.04174637794494629,
+  "candidate_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 6557,
+      "label_consistency": 0.17492756247520447
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 35954,
+      "label_consistency": 0.19121655821800232
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 33290,
+      "label_consistency": 0.2364373654127121
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 31922,
+      "label_consistency": 0.4080258309841156
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 11817,
+      "label_consistency": 0.6087839603424072
+    }
+  ],
+  "semantic_pre_limit_edges": 24005,
+  "semantic_pre_limit_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 12329,
+      "label_consistency": 0.47173333168029785
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 11676,
+      "label_consistency": 0.6091127395629883
+    }
+  ],
+  "diagnostic_history": [
+    {
+      "embedding_knn_label_purity": 0.5593056082725525,
+      "embedding_knn_cross_class_rate": 0.4406943917274475,
+      "cosine_same_label_mean": 0.27143046259880066,
+      "cosine_diff_label_mean": 0.22061213850975037,
+      "cosine_gap": 0.05081832408905029,
+      "semantic_endpoint_same_edge_cosine_mean": 0.927384078502655,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.7977048754692078,
+      "semantic_endpoint_edge_cosine_gap": 0.12967920303344727,
+      "epoch": 0
+    },
+    {
+      "embedding_knn_label_purity": 0.559556782245636,
+      "embedding_knn_cross_class_rate": 0.440443217754364,
+      "cosine_same_label_mean": 0.7264806628227234,
+      "cosine_diff_label_mean": 0.6899659633636475,
+      "cosine_gap": 0.03651469945907593,
+      "semantic_endpoint_same_edge_cosine_mean": 0.981406033039093,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.940107524394989,
+      "semantic_endpoint_edge_cosine_gap": 0.041298508644104004,
+      "epoch": 5
+    }
+  ],
+  "run_group": "G0-R015_chameleon_soft_gate",
+  "config_name": "soft_gate_far005",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode train --dataset chameleon --split_id 0 --seed 0 --epochs 5 --diagnostic_every 5 --variant acr_min --fusion_alpha_mode adaptive_global --sem_select_mode soft_gate --tau_soft 0.7 --far_mode mutual_x --lambda_far 0.05 --output experiments/acr_gcl/results/gate0_geometry_smoke/G0-R015_chameleon_soft_gate_soft_gate_far005_s0.json --device cuda:0 --run_id G0-R015_chameleon_soft_gate_soft_gate_far005_s0",
+  "stdout_tail": "        0.8,\n        1.0\n      ],\n      \"edge_count\": 11817,\n      \"label_consistency\": 0.6087839603424072\n    }\n  ],\n  \"semantic_pre_limit_edges\": 24005,\n  \"semantic_pre_limit_soft_score_bins\": [\n    {\n      \"bin\": 0,\n      \"score_range\": [\n        0.0,\n        0.2\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 1,\n      \"score_range\": [\n        0.2,\n        0.4\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 2,\n      \"score_range\": [\n        0.4,\n        0.6\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 3,\n      \"score_range\": [\n        0.6,\n        0.8\n      ],\n      \"edge_count\": 12329,\n      \"label_consistency\": 0.47173333168029785\n    },\n    {\n      \"bin\": 4,\n      \"score_range\": [\n        0.8,\n        1.0\n      ],\n      \"edge_count\": 11676,\n      \"label_consistency\": 0.6091127395629883\n    }\n  ],\n  \"diagnostic_history\": [\n    {\n      \"embedding_knn_label_purity\": 0.5593056082725525,\n      \"embedding_knn_cross_class_rate\": 0.4406943917274475,\n      \"cosine_same_label_mean\": 0.27143046259880066,\n      \"cosine_diff_label_mean\": 0.22061213850975037,\n      \"cosine_gap\": 0.05081832408905029,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.927384078502655,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.7977048754692078,\n      \"semantic_endpoint_edge_cosine_gap\": 0.12967920303344727,\n      \"epoch\": 0\n    },\n    {\n      \"embedding_knn_label_purity\": 0.559556782245636,\n      \"embedding_knn_cross_class_rate\": 0.440443217754364,\n      \"cosine_same_label_mean\": 0.7264806628227234,\n      \"cosine_diff_label_mean\": 0.6899659633636475,\n      \"cosine_gap\": 0.03651469945907593,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.981406033039093,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.940107524394989,\n      \"semantic_endpoint_edge_cosine_gap\": 0.041298508644104004,\n      \"epoch\": 5\n    }\n  ]\n}",
+  "wall_sec": 5.908586615696549
+}

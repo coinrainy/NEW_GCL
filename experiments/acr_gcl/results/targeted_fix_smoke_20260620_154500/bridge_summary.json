@@ -1,0 +1,6 @@
+{
+  "results_dir": "experiments/acr_gcl/results/targeted_fix_smoke_20260620_154500",
+  "num_runs": 8,
+  "completed": 8,
+  "csv": "experiments/acr_gcl/results/targeted_fix_smoke_20260620_154500/summary.csv"
+}

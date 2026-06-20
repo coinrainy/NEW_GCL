@@ -1,0 +1,349 @@
+{
+  "verdict": "Gate0-FAIL",
+  "status": "stopped_early_after_cora_three_splits",
+  "reason": "Cora three-split partial M1 already violates hard Gate0 criteria: probesketch_full is far below basis_concat_lr, basis_autoencoder_256_lr, and strongest SSL control.",
+  "results_dir": "experiments/probesketch_ssl/results/gate0_20260621_m1",
+  "completed_json_files": 69,
+  "completed_train_rows": 54,
+  "expected_full_m1_train_rows": 240,
+  "cora_means": {
+    "raw_x_lr": 0.5453567035670357,
+    "basis_concat_lr": 0.8196494464944649,
+    "basis_pca_512_lr": 0.5874846248462484,
+    "basis_autoencoder_256_lr": 0.7587638376383764,
+    "basis_random_proj_256_lr": 0.5942496924969249,
+    "best_single_basis_block_lr": 0.8193419434194342,
+    "probesketch_dim128": 0.6729704797047971,
+    "probesketch_dim256": 0.6609778597785978,
+    "probesketch_full": 0.6380688806888068,
+    "probesketch_probe_only": 0.6023985239852399,
+    "probesketch_rank_only": 0.7257072570725708,
+    "probesketch_no_vicreg": 0.6472939729397295,
+    "grace_lite": 0.803659286592866,
+    "bgrl_lite": 0.7633763837638377,
+    "graphmae_lite": 0.7689114391143912
+  },
+  "cora_delta_full_vs_basis_concat_pp": -18.158056580565805,
+  "cora_delta_full_vs_basis_pca_512_pp": 5.058425584255843,
+  "cora_delta_full_vs_basis_autoencoder_256_pp": -12.069495694956956,
+  "cora_ssl_best_variant": "grace_lite",
+  "cora_delta_full_vs_ssl_best_pp": -16.559040590405914,
+  "cora_per_run": [
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "raw_x_lr",
+      "test_acc": 0.5479704797047971,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "basis_concat_lr",
+      "test_acc": 0.8210332103321033,
+      "embedding_dim": 7168
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "basis_pca_512_lr",
+      "test_acc": 0.6042435424354243,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "basis_autoencoder_256_lr",
+      "test_acc": 0.7804428044280443,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "basis_random_proj_256_lr",
+      "test_acc": 0.599169741697417,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "best_single_basis_block_lr",
+      "test_acc": 0.8288745387453874,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_dim128",
+      "test_acc": 0.6476014760147601,
+      "embedding_dim": 128
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_dim256",
+      "test_acc": 0.6632841328413284,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_full",
+      "test_acc": 0.6337638376383764,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_probe_only",
+      "test_acc": 0.617619926199262,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_rank_only",
+      "test_acc": 0.6969557195571956,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "probesketch_no_vicreg",
+      "test_acc": 0.6425276752767528,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "grace_lite",
+      "test_acc": 0.8141143911439115,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "bgrl_lite",
+      "test_acc": 0.7864391143911439,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 0,
+      "variant": "graphmae_lite",
+      "test_acc": 0.7933579335793358,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "raw_x_lr",
+      "test_acc": 0.5618081180811808,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "basis_concat_lr",
+      "test_acc": 0.8270295202952029,
+      "embedding_dim": 7168
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "basis_pca_512_lr",
+      "test_acc": 0.6000922509225092,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "basis_autoencoder_256_lr",
+      "test_acc": 0.7716789667896679,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "basis_random_proj_256_lr",
+      "test_acc": 0.5904059040590406,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "best_single_basis_block_lr",
+      "test_acc": 0.8205719557195572,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_dim128",
+      "test_acc": 0.6960332103321033,
+      "embedding_dim": 128
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_dim256",
+      "test_acc": 0.6568265682656826,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_full",
+      "test_acc": 0.6554428044280443,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_probe_only",
+      "test_acc": 0.6051660516605166,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_rank_only",
+      "test_acc": 0.7652214022140221,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "probesketch_no_vicreg",
+      "test_acc": 0.6665129151291513,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "grace_lite",
+      "test_acc": 0.8067343173431735,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "bgrl_lite",
+      "test_acc": 0.7642988929889298,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 1,
+      "variant": "graphmae_lite",
+      "test_acc": 0.7772140221402214,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "raw_x_lr",
+      "test_acc": 0.5262915129151291,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "basis_concat_lr",
+      "test_acc": 0.8108856088560885,
+      "embedding_dim": 7168
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "basis_pca_512_lr",
+      "test_acc": 0.5581180811808119,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "basis_autoencoder_256_lr",
+      "test_acc": 0.724169741697417,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "basis_random_proj_256_lr",
+      "test_acc": 0.5931734317343174,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "best_single_basis_block_lr",
+      "test_acc": 0.808579335793358,
+      "embedding_dim": 1433
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_dim128",
+      "test_acc": 0.6752767527675276,
+      "embedding_dim": 128
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_dim256",
+      "test_acc": 0.6628228782287823,
+      "embedding_dim": 256
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_full",
+      "test_acc": 0.625,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_probe_only",
+      "test_acc": 0.584409594095941,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_rank_only",
+      "test_acc": 0.7149446494464945,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "probesketch_no_vicreg",
+      "test_acc": 0.6328413284132841,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "grace_lite",
+      "test_acc": 0.790129151291513,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "bgrl_lite",
+      "test_acc": 0.7393911439114391,
+      "embedding_dim": 512
+    },
+    {
+      "dataset": "cora",
+      "seed": 2,
+      "variant": "graphmae_lite",
+      "test_acc": 0.7361623616236163,
+      "embedding_dim": 512
+    }
+  ],
+  "next_command": "[$idea-discovery](/root/aris_repo/skills/skills-codex/idea-discovery/SKILL.md) ProbeSketch-SSL Gate0 失败后，停止该路线并寻找新的图自监督/图对比学习正向方法 idea。"
+}

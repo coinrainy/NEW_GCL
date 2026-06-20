@@ -1,0 +1,241 @@
+dataset,split_id,seed,num_nodes,original_edges,candidate_edges,semantic_edges,far_edges,suspicious_edges,effective_fusion_alpha,teacher_overlap,far_mode,sem_select_mode,tau_soft,avg_semantic_degree,avg_far_degree,diagnostic_only_uses_labels,original_label_consistency,original_cross_class_rate,original_source_degree_cv,original_source_degree_max_min_ratio,original_empty_source_class_count,semantic_label_consistency,semantic_cross_class_rate,semantic_source_degree_cv,semantic_source_degree_max_min_ratio,semantic_empty_source_class_count,far_label_consistency,far_cross_class_rate,far_source_degree_cv,far_source_degree_max_min_ratio,far_empty_source_class_count,semantic_pre_limit_edges,run_id,returncode,command,stdout_tail,wall_sec,variant,epochs,edge_drop,device,num_edges,num_features,num_classes,lambda_far,lambda_far_mode,effective_lambda_far,self_confirmation_rate,final_loss,final_loss_node,final_loss_sem,final_loss_far,min_loss,elapsed_sec,val_acc,test_acc,test_macro_f1,final_embedding_knn_label_purity,final_embedding_knn_cross_class_rate,final_cosine_same_label_mean,final_cosine_diff_label_mean,final_cosine_gap,final_semantic_endpoint_same_edge_cosine_mean,final_semantic_endpoint_diff_edge_cosine_mean,final_semantic_endpoint_edge_cosine_gap
+actor,0,0,7600,53318.0,254046,118984,8040,21884,0.6524133682250977,0.0016629796009510756,mutual_x,soft_topk,0.7,15.65578947368421,1.0578947368421052,True,0.2167373150587082,0.7832626849412918,0.039847299456596375,1.1137893199920654,0,0.23130841553211212,0.7686915844678879,0.12247991561889648,1.4268975257873535,0,0.28681594133377075,0.7131840586662292,0.16186563670635223,1.6031138896942139,0,160837,G0-R001,0,/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset actor --split_id 0 --seed 0 --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103/G0-R001.json --device cuda:0 --run_id G0-R001,"    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 5519,
+      ""label_consistency"": 0.25946730375289917
+    }
+  ],
+  ""semantic_pre_limit_edges"": 160837,
+  ""semantic_pre_limit_soft_score_bins"": [
+    {
+      ""bin"": 0,
+      ""score_range"": [
+        0.0,
+        0.2
+      ],
+      ""edge_count"": 0,
+      ""label_consistency"": null
+    },
+    {
+      ""bin"": 1,
+      ""score_range"": [
+        0.2,
+        0.4
+      ],
+      ""edge_count"": 14701,
+      ""label_consistency"": 0.21046188473701477
+    },
+    {
+      ""bin"": 2,
+      ""score_range"": [
+        0.4,
+        0.6
+      ],
+      ""edge_count"": 82963,
+      ""label_consistency"": 0.2260405272245407
+    },
+    {
+      ""bin"": 3,
+      ""score_range"": [
+        0.6,
+        0.8
+      ],
+      ""edge_count"": 57654,
+      ""label_consistency"": 0.23895999789237976
+    },
+    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 5519,
+      ""label_consistency"": 0.25946730375289917
+    }
+  ],
+  ""run_id"": ""G0-R001""
+}",8.927866611629725,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+actor,0,0,7600,53318.0,254046,118984,8040,21884,0.6524133682250977,0.0016629796009510756,mutual_x,soft_topk,0.7,15.65578947368421,1.0578947368421052,True,0.2167373150587082,0.7832626849412918,0.039847299456596375,1.1137893199920654,0,0.23130841553211212,0.7686915844678879,0.12247991561889648,1.4268975257873535,0,0.28681594133377075,0.7131840586662292,0.16186563670635223,1.6031138896942139,0,160837,G0-R002_actor,0,/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset actor --split_id 0 --seed 0 --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103/G0-R002_actor.json --device cuda:0 --run_id G0-R002_actor,"    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 5519,
+      ""label_consistency"": 0.25946730375289917
+    }
+  ],
+  ""semantic_pre_limit_edges"": 160837,
+  ""semantic_pre_limit_soft_score_bins"": [
+    {
+      ""bin"": 0,
+      ""score_range"": [
+        0.0,
+        0.2
+      ],
+      ""edge_count"": 0,
+      ""label_consistency"": null
+    },
+    {
+      ""bin"": 1,
+      ""score_range"": [
+        0.2,
+        0.4
+      ],
+      ""edge_count"": 14701,
+      ""label_consistency"": 0.21046188473701477
+    },
+    {
+      ""bin"": 2,
+      ""score_range"": [
+        0.4,
+        0.6
+      ],
+      ""edge_count"": 82963,
+      ""label_consistency"": 0.2260405272245407
+    },
+    {
+      ""bin"": 3,
+      ""score_range"": [
+        0.6,
+        0.8
+      ],
+      ""edge_count"": 57654,
+      ""label_consistency"": 0.23895999789237976
+    },
+    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 5519,
+      ""label_consistency"": 0.25946730375289917
+    }
+  ],
+  ""run_id"": ""G0-R002_actor""
+}",7.985107500106096,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+chameleon,0,0,2277,62742.0,119540,33486,4374,6188,0.23504464328289032,0.04659397527575493,mutual_x,soft_topk,0.7,14.706192358366271,1.9209486166007905,True,0.229925736784935,0.770074263215065,0.21152199804782867,1.7852840423583984,0,0.49656572937965393,0.5034342706203461,0.030322642996907234,1.0884790420532227,0,0.19250114262104034,0.8074988573789597,0.24679136276245117,1.921916127204895,0,76593,G0-R002_chameleon,0,/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset chameleon --split_id 0 --seed 0 --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103/G0-R002_chameleon.json --device cuda:0 --run_id G0-R002_chameleon,"    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 11816,
+      ""label_consistency"": 0.6088354587554932
+    }
+  ],
+  ""semantic_pre_limit_edges"": 76593,
+  ""semantic_pre_limit_soft_score_bins"": [
+    {
+      ""bin"": 0,
+      ""score_range"": [
+        0.0,
+        0.2
+      ],
+      ""edge_count"": 0,
+      ""label_consistency"": null
+    },
+    {
+      ""bin"": 1,
+      ""score_range"": [
+        0.2,
+        0.4
+      ],
+      ""edge_count"": 13718,
+      ""label_consistency"": 0.21074500679969788
+    },
+    {
+      ""bin"": 2,
+      ""score_range"": [
+        0.4,
+        0.6
+      ],
+      ""edge_count"": 26446,
+      ""label_consistency"": 0.23485592007637024
+    },
+    {
+      ""bin"": 3,
+      ""score_range"": [
+        0.6,
+        0.8
+      ],
+      ""edge_count"": 24754,
+      ""label_consistency"": 0.40199562907218933
+    },
+    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 11675,
+      ""label_consistency"": 0.6091648936271667
+    }
+  ],
+  ""run_id"": ""G0-R002_chameleon""
+}",7.340643599629402,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+actor,0,0,7600,,254046,118984,8040,21884,0.6524133682250977,0.0016629796009510756,mutual_x,soft_topk,0.7,,,True,0.2167373150587082,0.7832626849412918,0.039847299456596375,1.1137893199920654,0,0.23130841553211212,0.7686915844678879,0.12247991561889648,1.4268975257873535,0,0.28681594133377075,0.7131840586662292,0.16186563670635223,1.6031138896942139,0,160837,G0-R003,0,/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode train --dataset actor --variant acr_min --split_id 0 --seed 0 --epochs 20 --diagnostic_every 10 --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103/G0-R003.json --device cuda:0 --run_id G0-R003,"      ""score_range"": [
+        0.2,
+        0.4
+      ],
+      ""edge_count"": 14701,
+      ""label_consistency"": 0.21046188473701477
+    },
+    {
+      ""bin"": 2,
+      ""score_range"": [
+        0.4,
+        0.6
+      ],
+      ""edge_count"": 82963,
+      ""label_consistency"": 0.2260405272245407
+    },
+    {
+      ""bin"": 3,
+      ""score_range"": [
+        0.6,
+        0.8
+      ],
+      ""edge_count"": 57654,
+      ""label_consistency"": 0.23895999789237976
+    },
+    {
+      ""bin"": 4,
+      ""score_range"": [
+        0.8,
+        1.0
+      ],
+      ""edge_count"": 5519,
+      ""label_consistency"": 0.25946730375289917
+    }
+  ],
+  ""diagnostic_history"": [
+    {
+      ""embedding_knn_label_purity"": 0.23743516206741333,
+      ""embedding_knn_cross_class_rate"": 0.7625648379325867,
+      ""cosine_same_label_mean"": 0.8346371054649353,
+      ""cosine_diff_label_mean"": 0.8298161625862122,
+      ""cosine_gap"": 0.0048209428787231445,
+      ""semantic_endpoint_same_edge_cosine_mean"": 0.8904867172241211,
+      ""semantic_endpoint_diff_edge_cosine_mean"": 0.888540506362915,
+      ""semantic_endpoint_edge_cosine_gap"": 0.0019462108612060547,
+      ""epoch"": 10
+    },
+    {
+      ""embedding_knn_label_purity"": 0.23349738121032715,
+      ""embedding_knn_cross_class_rate"": 0.7665026187896729,
+      ""cosine_same_label_mean"": 0.8272017240524292,
+      ""cosine_diff_label_mean"": 0.8245302438735962,
+      ""cosine_gap"": 0.002671480178833008,
+      ""semantic_endpoint_same_edge_cosine_mean"": 0.891695499420166,
+      ""semantic_endpoint_diff_edge_cosine_mean"": 0.8887534737586975,
+      ""semantic_endpoint_edge_cosine_gap"": 0.002942025661468506,
+      ""epoch"": 20
+    }
+  ]
+}",10.345682084560394,acr_min,20.0,0.0,cuda:0,53318.0,932.0,5.0,0.05,fixed,0.05,0.092735156416893,11.469099044799805,9.273151397705078,8.791776657104492,8.751846313476562,11.469099044799805,1.642757598310709,0.26644736842105265,0.2611842105263158,0.10001644169323917,0.23349738121032715,0.7665026187896729,0.8300037980079651,0.8265877962112427,0.003416001796722412,0.8909487128257751,0.8883006572723389,0.0026480555534362793

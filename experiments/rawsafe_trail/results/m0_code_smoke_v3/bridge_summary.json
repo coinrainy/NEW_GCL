@@ -1,0 +1,11 @@
+{
+  "results_dir": "experiments/rawsafe_trail/results/m0_code_smoke_v3",
+  "summary_csv": "experiments/rawsafe_trail/results/m0_code_smoke_v3/summary.csv",
+  "num_result_files": 18,
+  "verdict": "M0-SANITY-PASS",
+  "reason": "M0 completed 2/2 data checks and 16/16 train/eval runs.",
+  "mean_delta_vs_direct_best_pp": null,
+  "mean_delta_vs_ssl_best_pp": null,
+  "mean_delta_vs_learned_prop_pp": null,
+  "next_command": "python experiments/rawsafe_trail/run_gate0_m0_m1.py --stage m1 --results_dir experiments/rawsafe_trail/results/m0_code_smoke_v3 --device cuda:0 --resume"
+}

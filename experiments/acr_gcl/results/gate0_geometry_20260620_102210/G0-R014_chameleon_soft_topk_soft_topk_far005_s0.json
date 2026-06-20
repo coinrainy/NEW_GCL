@@ -1,0 +1,282 @@
+{
+  "run_id": "G0-R014_chameleon_soft_topk_soft_topk_far005_s0",
+  "dataset": "chameleon",
+  "variant": "acr_min",
+  "split_id": 0,
+  "seed": 0,
+  "epochs": 60,
+  "edge_drop": 0.0,
+  "device": "cuda:0",
+  "num_nodes": 2277,
+  "num_edges": 62742,
+  "num_features": 2325,
+  "num_classes": 5,
+  "candidate_edges": 119540,
+  "semantic_edges": 33488,
+  "far_edges": 4374,
+  "suspicious_edges": 6186,
+  "effective_fusion_alpha": 0.23504464328289032,
+  "teacher_overlap": 0.04659397527575493,
+  "far_mode": "mutual_x",
+  "sem_select_mode": "soft_topk",
+  "tau_soft": 0.7,
+  "lambda_far": 0.05,
+  "lambda_far_mode": "fixed",
+  "effective_lambda_far": 0.05,
+  "self_confirmation_rate": 0.35594838857650757,
+  "diagnostic_only_uses_labels": true,
+  "final_loss": 9.071218490600586,
+  "final_loss_node": 7.300899505615234,
+  "final_loss_sem": 6.840709209442139,
+  "final_loss_far": 8.043535232543945,
+  "min_loss": 9.071218490600586,
+  "elapsed_sec": 1.5985159035772085,
+  "val_acc": 0.29766803840877915,
+  "test_acc": 0.3201754385964912,
+  "test_macro_f1": 0.31417133225807986,
+  "original_label_consistency": 0.229925736784935,
+  "original_cross_class_rate": 0.770074263215065,
+  "original_source_degree_by_class": [
+    21.9407901763916,
+    24.763044357299805,
+    27.322296142578125,
+    26.506717681884766,
+    39.1705436706543
+  ],
+  "original_source_edge_count_by_class": [
+    10005,
+    11391,
+    12377,
+    13810,
+    15159
+  ],
+  "original_source_degree_cv": 0.21152199804782867,
+  "original_source_degree_max_min_ratio": 1.7852840423583984,
+  "original_empty_source_class_count": 0,
+  "semantic_label_consistency": 0.49647635221481323,
+  "semantic_cross_class_rate": 0.5035236477851868,
+  "semantic_source_degree_by_class": [
+    14.225876808166504,
+    15.491304397583008,
+    14.89183235168457,
+    14.395393371582031,
+    14.545219421386719
+  ],
+  "semantic_source_edge_count_by_class": [
+    6487,
+    7126,
+    6746,
+    7500,
+    5629
+  ],
+  "semantic_source_degree_cv": 0.030462991446256638,
+  "semantic_source_degree_max_min_ratio": 1.0889525413513184,
+  "semantic_empty_source_class_count": 0,
+  "far_label_consistency": 0.19250114262104034,
+  "far_cross_class_rate": 0.8074988573789597,
+  "far_source_degree_by_class": [
+    2.3837718963623047,
+    2.132608652114868,
+    2.348785877227783,
+    1.4625719785690308,
+    1.2403100728988647
+  ],
+  "far_source_edge_count_by_class": [
+    1087,
+    981,
+    1064,
+    762,
+    480
+  ],
+  "far_source_degree_cv": 0.24679136276245117,
+  "far_source_degree_max_min_ratio": 1.921916127204895,
+  "far_empty_source_class_count": 0,
+  "final_embedding_knn_label_purity": 0.5396700501441956,
+  "final_embedding_knn_cross_class_rate": 0.46032994985580444,
+  "final_cosine_same_label_mean": 0.46200984716415405,
+  "final_cosine_diff_label_mean": 0.4040846526622772,
+  "final_cosine_gap": 0.05792519450187683,
+  "final_semantic_endpoint_same_edge_cosine_mean": 0.9610760807991028,
+  "final_semantic_endpoint_diff_edge_cosine_mean": 0.863799512386322,
+  "final_semantic_endpoint_edge_cosine_gap": 0.09727656841278076,
+  "candidate_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 6557,
+      "label_consistency": 0.17492756247520447
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 35954,
+      "label_consistency": 0.19121655821800232
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 33291,
+      "label_consistency": 0.23637019097805023
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 31924,
+      "label_consistency": 0.40812554955482483
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 11814,
+      "label_consistency": 0.6087692379951477
+    }
+  ],
+  "semantic_pre_limit_edges": 76593,
+  "semantic_pre_limit_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 13718,
+      "label_consistency": 0.21067211031913757
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 26450,
+      "label_consistency": 0.2348204106092453
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 24752,
+      "label_consistency": 0.40210893750190735
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 11673,
+      "label_consistency": 0.6090978980064392
+    }
+  ],
+  "diagnostic_history": [
+    {
+      "embedding_knn_label_purity": 0.559390664100647,
+      "embedding_knn_cross_class_rate": 0.440609335899353,
+      "cosine_same_label_mean": 0.27143046259880066,
+      "cosine_diff_label_mean": 0.22061213850975037,
+      "cosine_gap": 0.05081832408905029,
+      "semantic_endpoint_same_edge_cosine_mean": 0.8704442977905273,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.6520705819129944,
+      "semantic_endpoint_edge_cosine_gap": 0.21837371587753296,
+      "epoch": 0
+    },
+    {
+      "embedding_knn_label_purity": 0.5428177714347839,
+      "embedding_knn_cross_class_rate": 0.45718222856521606,
+      "cosine_same_label_mean": 0.6954938769340515,
+      "cosine_diff_label_mean": 0.6505187153816223,
+      "cosine_gap": 0.0449751615524292,
+      "semantic_endpoint_same_edge_cosine_mean": 0.9753296971321106,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.9127712845802307,
+      "semantic_endpoint_edge_cosine_gap": 0.06255841255187988,
+      "epoch": 10
+    },
+    {
+      "embedding_knn_label_purity": 0.5299605131149292,
+      "embedding_knn_cross_class_rate": 0.4700394868850708,
+      "cosine_same_label_mean": 0.6343518495559692,
+      "cosine_diff_label_mean": 0.5643080472946167,
+      "cosine_gap": 0.07004380226135254,
+      "semantic_endpoint_same_edge_cosine_mean": 0.9764199256896973,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.9107584357261658,
+      "semantic_endpoint_edge_cosine_gap": 0.0656614899635315,
+      "epoch": 20
+    },
+    {
+      "embedding_knn_label_purity": 0.5331615805625916,
+      "embedding_knn_cross_class_rate": 0.46683841943740845,
+      "cosine_same_label_mean": 0.5898768305778503,
+      "cosine_diff_label_mean": 0.5143245458602905,
+      "cosine_gap": 0.07555228471755981,
+      "semantic_endpoint_same_edge_cosine_mean": 0.9738844633102417,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.8985428214073181,
+      "semantic_endpoint_edge_cosine_gap": 0.07534164190292358,
+      "epoch": 30
+    },
+    {
+      "embedding_knn_label_purity": 0.5342402458190918,
+      "embedding_knn_cross_class_rate": 0.4657597541809082,
+      "cosine_same_label_mean": 0.5518238544464111,
+      "cosine_diff_label_mean": 0.4828178286552429,
+      "cosine_gap": 0.06900602579116821,
+      "semantic_endpoint_same_edge_cosine_mean": 0.9681061506271362,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.8847503662109375,
+      "semantic_endpoint_edge_cosine_gap": 0.08335578441619873,
+      "epoch": 40
+    },
+    {
+      "embedding_knn_label_purity": 0.531391441822052,
+      "embedding_knn_cross_class_rate": 0.468608558177948,
+      "cosine_same_label_mean": 0.5183343291282654,
+      "cosine_diff_label_mean": 0.46006128191947937,
+      "cosine_gap": 0.05827304720878601,
+      "semantic_endpoint_same_edge_cosine_mean": 0.963484525680542,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.8735305666923523,
+      "semantic_endpoint_edge_cosine_gap": 0.0899539589881897,
+      "epoch": 50
+    },
+    {
+      "embedding_knn_label_purity": 0.5397357940673828,
+      "embedding_knn_cross_class_rate": 0.4602642059326172,
+      "cosine_same_label_mean": 0.4708872139453888,
+      "cosine_diff_label_mean": 0.3996053636074066,
+      "cosine_gap": 0.07128185033798218,
+      "semantic_endpoint_same_edge_cosine_mean": 0.9612287282943726,
+      "semantic_endpoint_diff_edge_cosine_mean": 0.8611791729927063,
+      "semantic_endpoint_edge_cosine_gap": 0.10004955530166626,
+      "epoch": 60
+    }
+  ],
+  "run_group": "G0-R014_chameleon_soft_topk",
+  "config_name": "soft_topk_far005",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode train --dataset chameleon --split_id 0 --seed 0 --epochs 60 --diagnostic_every 10 --variant acr_min --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210/G0-R014_chameleon_soft_topk_soft_topk_far005_s0.json --device cuda:0 --run_id G0-R014_chameleon_soft_topk_soft_topk_far005_s0",
+  "stdout_tail": "  \"diagnostic_history\": [\n    {\n      \"embedding_knn_label_purity\": 0.559390664100647,\n      \"embedding_knn_cross_class_rate\": 0.440609335899353,\n      \"cosine_same_label_mean\": 0.27143046259880066,\n      \"cosine_diff_label_mean\": 0.22061213850975037,\n      \"cosine_gap\": 0.05081832408905029,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.8704442977905273,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.6520705819129944,\n      \"semantic_endpoint_edge_cosine_gap\": 0.21837371587753296,\n      \"epoch\": 0\n    },\n    {\n      \"embedding_knn_label_purity\": 0.5428177714347839,\n      \"embedding_knn_cross_class_rate\": 0.45718222856521606,\n      \"cosine_same_label_mean\": 0.6954938769340515,\n      \"cosine_diff_label_mean\": 0.6505187153816223,\n      \"cosine_gap\": 0.0449751615524292,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.9753296971321106,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.9127712845802307,\n      \"semantic_endpoint_edge_cosine_gap\": 0.06255841255187988,\n      \"epoch\": 10\n    },\n    {\n      \"embedding_knn_label_purity\": 0.5299605131149292,\n      \"embedding_knn_cross_class_rate\": 0.4700394868850708,\n      \"cosine_same_label_mean\": 0.6343518495559692,\n      \"cosine_diff_label_mean\": 0.5643080472946167,\n      \"cosine_gap\": 0.07004380226135254,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.9764199256896973,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.9107584357261658,\n      \"semantic_endpoint_edge_cosine_gap\": 0.0656614899635315,\n      \"epoch\": 20\n    },\n    {\n      \"embedding_knn_label_purity\": 0.5331615805625916,\n      \"embedding_knn_cross_class_rate\": 0.46683841943740845,\n      \"cosine_same_label_mean\": 0.5898768305778503,\n      \"cosine_diff_label_mean\": 0.5143245458602905,\n      \"cosine_gap\": 0.07555228471755981,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.9738844633102417,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.8985428214073181,\n      \"semantic_endpoint_edge_cosine_gap\": 0.07534164190292358,\n      \"epoch\": 30\n    },\n    {\n      \"embedding_knn_label_purity\": 0.5342402458190918,\n      \"embedding_knn_cross_class_rate\": 0.4657597541809082,\n      \"cosine_same_label_mean\": 0.5518238544464111,\n      \"cosine_diff_label_mean\": 0.4828178286552429,\n      \"cosine_gap\": 0.06900602579116821,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.9681061506271362,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.8847503662109375,\n      \"semantic_endpoint_edge_cosine_gap\": 0.08335578441619873,\n      \"epoch\": 40\n    },\n    {\n      \"embedding_knn_label_purity\": 0.531391441822052,\n      \"embedding_knn_cross_class_rate\": 0.468608558177948,\n      \"cosine_same_label_mean\": 0.5183343291282654,\n      \"cosine_diff_label_mean\": 0.46006128191947937,\n      \"cosine_gap\": 0.05827304720878601,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.963484525680542,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.8735305666923523,\n      \"semantic_endpoint_edge_cosine_gap\": 0.0899539589881897,\n      \"epoch\": 50\n    },\n    {\n      \"embedding_knn_label_purity\": 0.5397357940673828,\n      \"embedding_knn_cross_class_rate\": 0.4602642059326172,\n      \"cosine_same_label_mean\": 0.4708872139453888,\n      \"cosine_diff_label_mean\": 0.3996053636074066,\n      \"cosine_gap\": 0.07128185033798218,\n      \"semantic_endpoint_same_edge_cosine_mean\": 0.9612287282943726,\n      \"semantic_endpoint_diff_edge_cosine_mean\": 0.8611791729927063,\n      \"semantic_endpoint_edge_cosine_gap\": 0.10004955530166626,\n      \"epoch\": 60\n    }\n  ]\n}",
+  "wall_sec": 8.258793583139777
+}

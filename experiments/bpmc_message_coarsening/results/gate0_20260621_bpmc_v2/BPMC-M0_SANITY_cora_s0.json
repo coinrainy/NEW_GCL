@@ -1,0 +1,22 @@
+{
+  "mode": "data_sanity",
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "train_size": 270,
+  "val_size": 270,
+  "test_size": 2168,
+  "uses_ground_truth_labels_for_eval": true,
+  "uses_labels_for_training": false,
+  "run_id": "BPMC-M0_SANITY_cora_s0",
+  "code_hash": "c25a2042cd6cfa304d21aa8e73508c8d4c71570de1df3ed9378da1cd954f52c3",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/bpmc_message_coarsening/bpmc_gate0.py --mode data_sanity --dataset cora --split_id 0 --seed 0 --output experiments/bpmc_message_coarsening/results/gate0_20260621_bpmc_v2/BPMC-M0_SANITY_cora_s0.json --device cuda:0 --run_id BPMC-M0_SANITY_cora_s0",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"cora\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2708,\n  \"num_edges\": 10556,\n  \"num_features\": 1433,\n  \"num_classes\": 7,\n  \"train_size\": 270,\n  \"val_size\": 270,\n  \"test_size\": 2168,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"uses_labels_for_training\": false,\n  \"run_id\": \"BPMC-M0_SANITY_cora_s0\",\n  \"code_hash\": \"c25a2042cd6cfa304d21aa8e73508c8d4c71570de1df3ed9378da1cd954f52c3\"\n}",
+  "wall_sec": 5.984391750767827,
+  "runner_code_hash": "bd8a4f8a2480d35ea7db38d3525776c0131278a23c50106558bce910f3d32ed3"
+}

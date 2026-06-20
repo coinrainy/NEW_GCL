@@ -1,0 +1,179 @@
+{
+  "dataset": "squirrel",
+  "variant": "acr_min",
+  "split_id": 1,
+  "seed": 1,
+  "num_nodes": 5201,
+  "original_edges": 396706,
+  "candidate_edges": 533134,
+  "semantic_edges": 78110,
+  "far_edges": 8994,
+  "suspicious_edges": 23978,
+  "effective_fusion_alpha": 0.26248595118522644,
+  "teacher_overlap": 0.018915878608822823,
+  "far_mode": "mutual_x",
+  "sem_select_mode": "soft_topk",
+  "tau_soft": 0.7,
+  "avg_semantic_degree": 15.01826571813113,
+  "avg_far_degree": 1.7292828302249568,
+  "diagnostic_only_uses_labels": true,
+  "original_label_consistency": 0.2221342772245407,
+  "original_cross_class_rate": 0.7778657227754593,
+  "original_source_degree_by_class": [
+    46.38771438598633,
+    61.86057662963867,
+    73.97305297851562,
+    88.06922912597656,
+    111.13941955566406
+  ],
+  "original_source_edge_count_by_class": [
+    48336,
+    64335,
+    76858,
+    91592,
+    115585
+  ],
+  "original_source_degree_cv": 0.2908185124397278,
+  "original_source_degree_max_min_ratio": 2.3958804607391357,
+  "original_empty_source_class_count": 0,
+  "semantic_label_consistency": 0.34553834795951843,
+  "semantic_cross_class_rate": 0.6544616520404816,
+  "semantic_source_degree_by_class": [
+    14.554702758789062,
+    15.226922988891602,
+    15.03657341003418,
+    14.659615516662598,
+    15.614422798156738
+  ],
+  "semantic_source_edge_count_by_class": [
+    15166,
+    15836,
+    15623,
+    15246,
+    16239
+  ],
+  "semantic_source_degree_cv": 0.025664031505584717,
+  "semantic_source_degree_max_min_ratio": 1.0728094577789307,
+  "semantic_empty_source_class_count": 0,
+  "far_label_consistency": 0.23082053661346436,
+  "far_cross_class_rate": 0.7691794633865356,
+  "far_source_degree_by_class": [
+    2.639155387878418,
+    2.1528847217559814,
+    1.6342637538909912,
+    1.2692307233810425,
+    0.9490384459495544
+  ],
+  "far_source_edge_count_by_class": [
+    2750,
+    2239,
+    1698,
+    1320,
+    987
+  ],
+  "far_source_degree_cv": 0.3505646288394928,
+  "far_source_degree_max_min_ratio": 2.7808730602264404,
+  "far_empty_source_class_count": 0,
+  "candidate_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 33033,
+      "label_consistency": 0.19964882731437683
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 159260,
+      "label_consistency": 0.2088848352432251
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 157879,
+      "label_consistency": 0.22018127143383026
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 128100,
+      "label_consistency": 0.258321613073349
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 54862,
+      "label_consistency": 0.36369436979293823
+    }
+  ],
+  "semantic_pre_limit_edges": 337191,
+  "semantic_pre_limit_soft_score_bins": [
+    {
+      "bin": 0,
+      "score_range": [
+        0.0,
+        0.2
+      ],
+      "edge_count": 0,
+      "label_consistency": null
+    },
+    {
+      "bin": 1,
+      "score_range": [
+        0.2,
+        0.4
+      ],
+      "edge_count": 57416,
+      "label_consistency": 0.21596767008304596
+    },
+    {
+      "bin": 2,
+      "score_range": [
+        0.4,
+        0.6
+      ],
+      "edge_count": 123033,
+      "label_consistency": 0.2238098680973053
+    },
+    {
+      "bin": 3,
+      "score_range": [
+        0.6,
+        0.8
+      ],
+      "edge_count": 101880,
+      "label_consistency": 0.2525814473628998
+    },
+    {
+      "bin": 4,
+      "score_range": [
+        0.8,
+        1.0
+      ],
+      "edge_count": 54862,
+      "label_consistency": 0.36369436979293823
+    }
+  ],
+  "run_id": "G0-R008_squirrel_soft_topk_far005_s1",
+  "run_group": "G0-R008_squirrel_reference",
+  "config_name": "soft_topk_far005",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset squirrel --split_id 1 --seed 1 --variant acr_min --fusion_alpha_mode adaptive_global --sem_select_mode soft_topk --far_mode mutual_x --lambda_far 0.05 --output /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/G0-R008_squirrel_soft_topk_far005_s1.json --device cuda:0 --run_id G0-R008_squirrel_soft_topk_far005_s1",
+  "stdout_tail": "    {\n      \"bin\": 4,\n      \"score_range\": [\n        0.8,\n        1.0\n      ],\n      \"edge_count\": 54862,\n      \"label_consistency\": 0.36369436979293823\n    }\n  ],\n  \"semantic_pre_limit_edges\": 337191,\n  \"semantic_pre_limit_soft_score_bins\": [\n    {\n      \"bin\": 0,\n      \"score_range\": [\n        0.0,\n        0.2\n      ],\n      \"edge_count\": 0,\n      \"label_consistency\": null\n    },\n    {\n      \"bin\": 1,\n      \"score_range\": [\n        0.2,\n        0.4\n      ],\n      \"edge_count\": 57416,\n      \"label_consistency\": 0.21596767008304596\n    },\n    {\n      \"bin\": 2,\n      \"score_range\": [\n        0.4,\n        0.6\n      ],\n      \"edge_count\": 123033,\n      \"label_consistency\": 0.2238098680973053\n    },\n    {\n      \"bin\": 3,\n      \"score_range\": [\n        0.6,\n        0.8\n      ],\n      \"edge_count\": 101880,\n      \"label_consistency\": 0.2525814473628998\n    },\n    {\n      \"bin\": 4,\n      \"score_range\": [\n        0.8,\n        1.0\n      ],\n      \"edge_count\": 54862,\n      \"label_consistency\": 0.36369436979293823\n    }\n  ],\n  \"run_id\": \"G0-R008_squirrel_soft_topk_far005_s1\"\n}",
+  "wall_sec": 7.791732644662261
+}

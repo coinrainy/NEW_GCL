@@ -1,0 +1,19 @@
+{
+  "mode": "data_sanity",
+  "dataset": "actor",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 7600,
+  "num_edges": 53318,
+  "num_features": 932,
+  "num_classes": 5,
+  "train_size": 3648,
+  "val_size": 2432,
+  "test_size": 1520,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "RST-M0_SANITY_actor_s0",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/rawsafe_trail/rawsafe_trail_pilot.py --mode data_sanity --dataset actor --split_id 0 --seed 0 --output experiments/rawsafe_trail/results/m0_code_smoke_v2/RST-M0_SANITY_actor_s0.json --device cuda:0 --run_id RST-M0_SANITY_actor_s0",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"actor\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 7600,\n  \"num_edges\": 53318,\n  \"num_features\": 932,\n  \"num_classes\": 5,\n  \"train_size\": 3648,\n  \"val_size\": 2432,\n  \"test_size\": 1520,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"RST-M0_SANITY_actor_s0\"\n}",
+  "wall_sec": 6.115237163379788
+}

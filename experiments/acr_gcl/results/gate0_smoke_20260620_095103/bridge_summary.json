@@ -1,0 +1,7 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103",
+  "scope": "Gate 0 smoke only: G0-R001 to G0-R003",
+  "num_runs": 4,
+  "completed": 4,
+  "csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_smoke_20260620_095103/summary.csv"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "original_edges": 10556,
+  "candidate_edges": 73440,
+  "semantic_edges": 2452,
+  "suspicious_edges": 4586,
+  "semantic_label_consistency": 0.8980424404144287,
+  "avg_semantic_degree": 0.9054652880354506,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset cora --split_id 0 --seed 0 --output experiments/acr_gcl/results/bridge_m0_test/R003_cora.json --device cuda:0 --run_id R003_cora",
+  "stdout_tail": "{\n  \"dataset\": \"cora\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2708,\n  \"original_edges\": 10556,\n  \"candidate_edges\": 73440,\n  \"semantic_edges\": 2452,\n  \"suspicious_edges\": 4586,\n  \"semantic_label_consistency\": 0.8980424404144287,\n  \"avg_semantic_degree\": 0.9054652880354506\n}",
+  "wall_sec": 7.559145634993911
+}

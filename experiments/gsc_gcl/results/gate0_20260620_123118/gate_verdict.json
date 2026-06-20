@@ -1,0 +1,237 @@
+{
+  "verdict": "Gate0-FAIL",
+  "reason": "Accuracy-first gate failed; mechanism metrics cannot justify continuation.",
+  "num_pairs": 15,
+  "num_datasets": 5,
+  "mean_delta_acc_pp": 0.011515719951020001,
+  "positive_datasets": 2,
+  "min_dataset_delta_acc_pp": -0.09606147934678178,
+  "pairs": [
+    {
+      "dataset": "actor",
+      "split_id": 0,
+      "seed": 0,
+      "base_acc": 0.26644736842105265,
+      "gsc_acc": 0.26644736842105265,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.12046804322577334,
+      "gsc_macro_f1": 0.12095513741358097,
+      "gsc_excluded_negative_ratio": 0.0024790512397885323,
+      "gsc_negative_similarity_variance": 0.15717262029647827
+    },
+    {
+      "dataset": "actor",
+      "split_id": 1,
+      "seed": 1,
+      "base_acc": 0.2519736842105263,
+      "gsc_acc": 0.2513157894736842,
+      "delta_acc_pp": -0.06578947368420796,
+      "base_macro_f1": 0.09871832502377058,
+      "gsc_macro_f1": 0.09670427838483095,
+      "gsc_excluded_negative_ratio": 0.0024790512397885323,
+      "gsc_negative_similarity_variance": 0.2015789896249771
+    },
+    {
+      "dataset": "actor",
+      "split_id": 2,
+      "seed": 2,
+      "base_acc": 0.2789473684210526,
+      "gsc_acc": 0.2776315789473684,
+      "delta_acc_pp": -0.13157894736842146,
+      "base_macro_f1": 0.13754577354361192,
+      "gsc_macro_f1": 0.1373581955797519,
+      "gsc_excluded_negative_ratio": 0.0024790512397885323,
+      "gsc_negative_similarity_variance": 0.21107563376426697
+    },
+    {
+      "dataset": "chameleon",
+      "split_id": 0,
+      "seed": 0,
+      "base_acc": 0.3157894736842105,
+      "gsc_acc": 0.3092105263157895,
+      "delta_acc_pp": -0.6578947368421018,
+      "base_macro_f1": 0.2930910305910306,
+      "gsc_macro_f1": 0.28634404027711646,
+      "gsc_excluded_negative_ratio": 0.008238810114562511,
+      "gsc_negative_similarity_variance": 0.47094571590423584
+    },
+    {
+      "dataset": "chameleon",
+      "split_id": 1,
+      "seed": 1,
+      "base_acc": 0.3333333333333333,
+      "gsc_acc": 0.3333333333333333,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.3033189617121384,
+      "gsc_macro_f1": 0.30290488241308366,
+      "gsc_excluded_negative_ratio": 0.008238617330789566,
+      "gsc_negative_similarity_variance": 0.4393932521343231
+    },
+    {
+      "dataset": "chameleon",
+      "split_id": 2,
+      "seed": 2,
+      "base_acc": 0.2741228070175439,
+      "gsc_acc": 0.2807017543859649,
+      "delta_acc_pp": 0.6578947368421018,
+      "base_macro_f1": 0.24732308427246869,
+      "gsc_macro_f1": 0.25276015666334445,
+      "gsc_excluded_negative_ratio": 0.008238617330789566,
+      "gsc_negative_similarity_variance": 0.47884202003479004
+    },
+    {
+      "dataset": "citeseer",
+      "split_id": 0,
+      "seed": 0,
+      "base_acc": 0.6709433962264151,
+      "gsc_acc": 0.6728301886792453,
+      "delta_acc_pp": 0.18867924528301883,
+      "base_macro_f1": 0.5725972294942854,
+      "gsc_macro_f1": 0.5742090987945658,
+      "gsc_excluded_negative_ratio": 0.005204321816563606,
+      "gsc_negative_similarity_variance": 0.24352726340293884
+    },
+    {
+      "dataset": "citeseer",
+      "split_id": 1,
+      "seed": 1,
+      "base_acc": 0.6928301886792453,
+      "gsc_acc": 0.6943396226415094,
+      "delta_acc_pp": 0.15094339622641062,
+      "base_macro_f1": 0.5984221305658359,
+      "gsc_macro_f1": 0.5999215371729274,
+      "gsc_excluded_negative_ratio": 0.005204321816563606,
+      "gsc_negative_similarity_variance": 0.17900235950946808
+    },
+    {
+      "dataset": "citeseer",
+      "split_id": 2,
+      "seed": 2,
+      "base_acc": 0.6807547169811321,
+      "gsc_acc": 0.6830188679245283,
+      "delta_acc_pp": 0.22641509433961593,
+      "base_macro_f1": 0.5885274678316915,
+      "gsc_macro_f1": 0.590368390168045,
+      "gsc_excluded_negative_ratio": 0.005204321816563606,
+      "gsc_negative_similarity_variance": 0.20651674270629883
+    },
+    {
+      "dataset": "cora",
+      "split_id": 0,
+      "seed": 0,
+      "base_acc": 0.5106088560885609,
+      "gsc_acc": 0.5106088560885609,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.3495578243170646,
+      "gsc_macro_f1": 0.34929688382167373,
+      "gsc_excluded_negative_ratio": 0.0067571550607681274,
+      "gsc_negative_similarity_variance": 0.22865329682826996
+    },
+    {
+      "dataset": "cora",
+      "split_id": 1,
+      "seed": 1,
+      "base_acc": 0.5041512915129152,
+      "gsc_acc": 0.5041512915129152,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.35232170336723007,
+      "gsc_macro_f1": 0.3521136406524198,
+      "gsc_excluded_negative_ratio": 0.0067571550607681274,
+      "gsc_negative_similarity_variance": 0.18313650786876678
+    },
+    {
+      "dataset": "cora",
+      "split_id": 2,
+      "seed": 2,
+      "base_acc": 0.5452029520295203,
+      "gsc_acc": 0.5461254612546126,
+      "delta_acc_pp": 0.0922509225092294,
+      "base_macro_f1": 0.3893649499562299,
+      "gsc_macro_f1": 0.38995145883182875,
+      "gsc_excluded_negative_ratio": 0.0067571550607681274,
+      "gsc_negative_similarity_variance": 0.20178204774856567
+    },
+    {
+      "dataset": "squirrel",
+      "split_id": 0,
+      "seed": 0,
+      "base_acc": 0.2737752161383285,
+      "gsc_acc": 0.27089337175792505,
+      "delta_acc_pp": -0.2881844380403453,
+      "base_macro_f1": 0.2338174587550545,
+      "gsc_macro_f1": 0.22977034039620792,
+      "gsc_excluded_negative_ratio": 0.003774140030145645,
+      "gsc_negative_similarity_variance": 0.48161792755126953
+    },
+    {
+      "dataset": "squirrel",
+      "split_id": 1,
+      "seed": 1,
+      "base_acc": 0.2516810758885687,
+      "gsc_acc": 0.2516810758885687,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.21326391403429062,
+      "gsc_macro_f1": 0.21323770169070927,
+      "gsc_excluded_negative_ratio": 0.003774140030145645,
+      "gsc_negative_similarity_variance": 0.49140697717666626
+    },
+    {
+      "dataset": "squirrel",
+      "split_id": 2,
+      "seed": 2,
+      "base_acc": 0.2516810758885687,
+      "gsc_acc": 0.2516810758885687,
+      "delta_acc_pp": 0.0,
+      "base_macro_f1": 0.20602675235803652,
+      "gsc_macro_f1": 0.2060251121165984,
+      "gsc_excluded_negative_ratio": 0.003774140030145645,
+      "gsc_negative_similarity_variance": 0.49920010566711426
+    }
+  ],
+  "dataset_summary": [
+    {
+      "dataset": "actor",
+      "runs": 3,
+      "base_acc": 0.2657894736842105,
+      "gsc_acc": 0.26513157894736844,
+      "delta_acc_pp": -0.0657894736842098,
+      "delta_std_pp": 0.06578947368421073
+    },
+    {
+      "dataset": "chameleon",
+      "runs": 3,
+      "base_acc": 0.30774853801169594,
+      "gsc_acc": 0.30774853801169594,
+      "delta_acc_pp": 0.0,
+      "delta_std_pp": 0.6578947368421018
+    },
+    {
+      "dataset": "citeseer",
+      "runs": 3,
+      "base_acc": 0.6815094339622642,
+      "gsc_acc": 0.6833962264150943,
+      "delta_acc_pp": 0.18867924528301513,
+      "delta_std_pp": 0.037735849056602655
+    },
+    {
+      "dataset": "cora",
+      "runs": 3,
+      "base_acc": 0.5199876998769988,
+      "gsc_acc": 0.5202952029520295,
+      "delta_acc_pp": 0.030750307503076463,
+      "delta_std_pp": 0.0532610949436949
+    },
+    {
+      "dataset": "squirrel",
+      "runs": 3,
+      "base_acc": 0.25904578930515526,
+      "gsc_acc": 0.2580851745116875,
+      "delta_acc_pp": -0.09606147934678178,
+      "delta_std_pp": 0.16638336287885439
+    }
+  ],
+  "next_command": null,
+  "route_status": "STOP_GSC",
+  "pivot_idea": "GateMix-GCL",
+  "pivot_command": "[$experiment-plan](/root/aris_repo/skills/skills-codex/experiment-plan/SKILL.md) 为 GateMix-GCL 形成 Gate 0 accuracy-first 实验计划：只设计 M0/M1 pilot，主判据是节点分类 accuracy；沿用 GSC-GCL 的停止规则，如果不能稳定超过同 backbone baseline，立即停止，不进入全量主实验或诊断/负结果补充。"
+}

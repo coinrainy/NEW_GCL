@@ -1,0 +1,12 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/elpa_gssl/results/gate0_20260620_161134",
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/elpa_gssl/results/gate0_20260620_161134/summary.csv",
+  "num_result_files": 22,
+  "verdict": "M0-SANITY-FAIL",
+  "reason": "M0 sanity failed: actor elpa_full below raw_x by -7.829 pp; actor random_episode_labels within 0.5 pp of best real episode system; actor random_episode_labels not clearly worse than elpa_full",
+  "macro_delta_vs_ssl_best_pp": null,
+  "macro_delta_vs_pseudo_ce_bank_pp": null,
+  "macro_delta_vs_ridge_no_grad_pp": null,
+  "macro_delta_vs_naq_style_proto_pp": null,
+  "next_command": "[$idea-discovery](/root/aris_repo/skills/skills-codex/idea-discovery/SKILL.md) ELPA-GSSL M0 sanity 失败后，停止该路线并切换到新的图节点分类正向方法 idea。"
+}

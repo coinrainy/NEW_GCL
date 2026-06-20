@@ -1,0 +1,17 @@
+{
+  "mode": "data_sanity",
+  "dataset": "pubmed",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 19717,
+  "num_edges": 88648,
+  "num_features": 500,
+  "num_classes": 3,
+  "train_size": 1971,
+  "val_size": 1971,
+  "test_size": 15775,
+  "uses_ground_truth_labels_for_eval": true,
+  "uses_labels_for_training": false,
+  "run_id": "smoke_pubmed",
+  "code_hash": "c25a2042cd6cfa304d21aa8e73508c8d4c71570de1df3ed9378da1cd954f52c3"
+}

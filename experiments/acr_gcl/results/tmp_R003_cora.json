@@ -1,0 +1,12 @@
+{
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "original_edges": 10556,
+  "candidate_edges": 73440,
+  "semantic_edges": 2452,
+  "suspicious_edges": 4586,
+  "semantic_label_consistency": 0.8980424404144287,
+  "avg_semantic_degree": 0.9054652880354506
+}

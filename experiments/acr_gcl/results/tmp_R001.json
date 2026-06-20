@@ -1,0 +1,13 @@
+{
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "train_size": 270,
+  "val_size": 270,
+  "test_size": 2168,
+  "edge_drop": 0.0
+}

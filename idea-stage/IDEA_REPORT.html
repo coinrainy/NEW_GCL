@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV-to-GNN 节点分类 Idea Discovery 报告</title>
+
+<meta name="generator" content="ARIS render-html (academic, v1)">
+<meta name="aris:source-path" content="idea-stage/IDEA_REPORT.md">
+<meta name="aris:source-sha256" content="32d15db6bd0b270517993f7d71ad27cd370b27beaee093ca46ac0a24cb8af8c4">
+<meta name="aris:generated-at" content="2026-06-20 18:12 UTC">
+
+<!-- MathJax 3 -->
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']], processEscapes: true },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] }
+};
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+
+<!-- highlight.js -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-light.min.css">
+<script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => hljs.highlightAll());</script>
+
+
+<style>
+:root {
+  --bg: #fdfcf7;
+  --bg-soft: #f4f1ea;
+  --bg-code: #f8f5ec;
+  --ink: #1a1a1a;
+  --ink-soft: #4a4a4a;
+  --ink-muted: #6b6b6b;
+  --primary: #1a4a8c;
+  --primary-soft: #2d6cb8;
+  --accent: #b8390e;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --info-bg: #dbeafe;
+  --good-bg: #d1fae5;
+  --good: #065f46;
+  --bad-bg: #fee2e2;
+  --bad: #991b1b;
+  --border: #d6d0c0;
+  --border-soft: #e8e3d5;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", "Crimson Pro", "Georgia", "Songti SC", "STSong", serif;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.layout {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 48px;
+  padding: 40px 32px;
+}
+
+nav.toc {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  font-size: 13px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  border-right: 1px solid var(--border-soft);
+  padding-right: 16px;
+}
+nav.toc h3 {
+  margin: 0 0 12px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+nav.toc ol { list-style: none; padding: 0; margin: 0; counter-reset: toc; }
+nav.toc ol li { margin: 5px 0; counter-increment: toc; }
+nav.toc ol li::before { content: counter(toc) ". "; color: var(--ink-muted); margin-right: 4px; }
+nav.toc a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px dotted transparent;
+}
+nav.toc a:hover { color: var(--primary); border-bottom-color: var(--primary); }
+nav.toc ul { list-style: none; padding-left: 14px; margin: 3px 0; font-size: 12px; }
+nav.toc ul li::before { content: "→ "; color: var(--border); }
+
+main { min-width: 0; }
+
+header.hero {
+  border-bottom: 3px double var(--primary);
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+}
+header.hero .eyebrow {
+  color: var(--accent);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+header.hero h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+header.hero .subtitle {
+  font-size: 16px;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+  font-style: italic;
+}
+header.hero .byline {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+}
+header.hero .byline strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+header.hero .meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border-soft);
+  padding-top: 14px;
+}
+header.hero .meta span strong { color: var(--ink-soft); }
+header.hero .meta code {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 11px;
+  background: var(--bg-soft);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+}
+
+h2 {
+  font-size: 24px;
+  margin: 44px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-weight: 700;
+}
+h2 .num { color: var(--primary); font-weight: 600; margin-right: 8px; }
+h3 { font-size: 19px; margin: 28px 0 10px; color: var(--primary); font-weight: 600; }
+h4 { font-size: 16px; margin: 20px 0 8px; color: var(--ink); font-weight: 600; }
+
+p { margin: 10px 0; }
+ul, ol { padding-left: 22px; margin: 10px 0; }
+ul li, ol li { margin: 4px 0; }
+ul li::marker { color: var(--primary); }
+
+strong { color: var(--accent); font-weight: 600; }
+em { color: var(--ink-soft); }
+
+a { color: var(--primary); }
+a:hover { color: var(--accent); }
+
+code:not(.hljs) {
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", "Consolas", monospace;
+  font-size: 0.86em;
+  background: var(--bg-code);
+  padding: 1px 5px;
+  border-radius: 3px;
+  border: 1px solid var(--border-soft);
+  color: var(--accent);
+}
+
+pre {
+  background: #fafaf6;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  padding: 0;
+  overflow-x: auto;
+  border-radius: 4px;
+  margin: 14px 0;
+}
+pre code, pre code.hljs {
+  background: transparent !important;
+  display: block;
+  padding: 14px 18px !important;
+  font-size: 13px;
+  line-height: 1.55;
+  font-family: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  color: var(--ink);
+}
+pre.diagram {
+  background: #f9f6ed;
+  border-left: 4px solid var(--accent);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.callout {
+  margin: 16px 0;
+  padding: 12px 16px;
+  border-radius: 4px;
+  border-left: 4px solid;
+  font-size: 15px;
+}
+.callout-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.callout-info { background: var(--info-bg); border-left-color: var(--primary); }
+.callout-info .callout-title { color: var(--primary); }
+.callout-warn { background: var(--warn-bg); border-left-color: var(--warn); }
+.callout-warn .callout-title { color: var(--warn); }
+.callout-good { background: var(--good-bg); border-left-color: var(--good); }
+.callout-good .callout-title { color: var(--good); }
+.callout-bad { background: var(--bad-bg); border-left-color: var(--bad); }
+.callout-bad .callout-title { color: var(--bad); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+thead { background: var(--primary); color: white; }
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+th { font-weight: 600; font-size: 13px; letter-spacing: 0.02em; }
+tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) { background: var(--bg-soft); }
+
+details.qa, details {
+  background: white;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+  margin: 10px 0;
+  padding: 0;
+}
+details summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--primary);
+  list-style: none;
+  user-select: none;
+}
+details summary::-webkit-details-marker { display: none; }
+details summary::before {
+  content: "▸ ";
+  margin-right: 4px;
+  display: inline-block;
+  transition: transform 0.15s;
+}
+details[open] summary::before { transform: rotate(90deg); }
+details[open] summary { border-bottom: 1px solid var(--border-soft); }
+details > :not(summary) { padding: 10px 14px; }
+details p:first-of-type { margin-top: 8px; }
+
+mjx-container[display="true"] { margin: 12px 0 !important; }
+
+footer.aris-footer {
+  margin-top: 60px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+footer.aris-footer a { color: var(--ink-muted); border-bottom: 1px dotted var(--border); }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 20px; padding: 20px 16px; }
+  nav.toc {
+    position: static;
+    max-height: none;
+    border-right: none;
+    border-bottom: 1px solid var(--border-soft);
+    padding-right: 0;
+    padding-bottom: 14px;
+  }
+  header.hero h1 { font-size: 24px; }
+  h2 { font-size: 20px; }
+}
+@media print {
+  nav.toc { display: none; }
+  .layout { grid-template-columns: 1fr; padding: 0; }
+  body { background: white; }
+  header.hero { border-bottom-color: var(--ink); }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<nav class="toc">
+  <h3>Contents</h3>
+  <ol>
+<li><a href="#executive-summary">Executive Summary</a>
+</li>
+<li><a href="#literature-landscape">Literature Landscape</a>
+</li>
+<li><a href="#cv-to-gnn-mapping">CV-to-GNN Mapping</a>
+</li>
+<li><a href="#ranked-ideas">Ranked Ideas</a>
+</li>
+<li><a href="#recommended-idea-bpmc">Recommended Idea: BPMC</a>
+<ul>
+<li><a href="#method">Method</a></li>
+<li><a href="#thesis">Thesis</a></li>
+<li><a href="#why-it-might-improve-node-classification">Why It Might Improve Node Classification</a></li>
+<li><a href="#novelty-boundary">Novelty Boundary</a></li>
+<li><a href="#strict-gate0--bounded-rescue-plan">Strict Gate0 + Bounded Rescue Plan</a></li>
+</ul>
+</li>
+<li><a href="#deep-review-summary">Deep Review Summary</a>
+</li>
+<li><a href="#eliminated--demoted-ideas">Eliminated / Demoted Ideas</a>
+</li>
+<li><a href="#refined-proposal">Refined Proposal</a>
+</li>
+<li><a href="#sources-used">Sources Used</a>
+</li>
+<li><a href="#next-steps">Next Steps</a>
+</li>
+<li><a href="#下一步命令">下一步命令</a>
+</li>
+</ol>
+</nav>
+
+<main>
+<header class="hero">
+  
+  <h1>CV-to-GNN 节点分类 Idea Discovery 报告</h1>
+  
+  
+  <div class="meta">
+    <span><strong>Source:</strong> <code>idea-stage/IDEA_REPORT.md</code></span>
+    <span><strong>SHA256:</strong> <code>32d15db6bd0b</code></span>
+    <span><strong>Rendered:</strong> 2026-06-20 18:12 UTC</span>
+    
+  </div>
+</header>
+
+<h1 id="cv-to-gnn-节点分类-idea-discovery-报告">CV-to-GNN 节点分类 Idea Discovery 报告</h1>
+<p><strong>方向</strong>: 参考计算机视觉中的方法改造范式，迁移到图节点分类，寻找能稳定提升性能并支撑正向方法论文的新 idea。 <strong>日期</strong>: 2026-06-21 <strong>Pipeline</strong>: research-lit -&gt; idea-creator -&gt; novelty-check -&gt; research-review -&gt; research-refine-pipeline <strong>Reviewer route</strong>: Codex 子智能体；未调用 Claude MCP。 <strong>Trace</strong>: <code>.aris/traces/idea-discovery/2026-06-21_run02/</code></p>
+<h2 id="executive-summary">Executive Summary</h2>
+<p>本轮没有发现“稳 go”的方法路线。唯一值得进入严格 Gate0 的候选是 <strong>Boundary-Preserving Message Coarsening for Node Classification (BPMC)</strong>，原始发散名为 <code>EgoTokenMerge-GNN</code>。它从 ViT token merging/pruning 得到启发，但论文叙事必须避免“把 token merge 搬到图上”的弱表述，改成更具体的主张：节点分类不需要 attend to every neighbor message，而需要一个有限的 local evidence set，压缩冗余同配消息，同时显式保留高差异 boundary messages。</p>
+<p>当前 verdict 是 <strong>Weak Go / strict Gate0-only</strong>。没有运行新 pilot，因此没有 empirical signal。若 Gate0 不能超过 <code>raw_x_lr</code>、<code>basis_concat_lr</code>、<code>best_single_basis_block_lr</code>、GCN/GAT/GraphSAGE、BGRL/GraphMAE-lite，以及至少一个 tokenized graph Transformer control，不应立刻否定整条路线；应先做有边界的 Gate miss triage，判断是否是实现、训练、控制组设置或单个方法选择导致。如果存在清晰可修复信号，允许最多 2 次最小 rescue；若仍不能形成 accuracy-first 改进，再停止或 pivot，不进入强基线矩阵、诊断补充或负结果论文。</p>
+<h2 id="literature-landscape">Literature Landscape</h2>
+<p>图节点分类的 GCL/SSL 空间已经很拥挤。本地综述和外部检索显示，近期强相关路线包括：uncertainty-guided augmentation/loss coupling、edge adversarial augmentation、joint spectral augmentation、augmentation-free self-contrast、masked graph autoencoders、graph mixup、graph TTA、多尺度 graph Transformer tokenization 和 heterophily-aware message passing。</p>
+<p>对本轮 CV-to-GNN 迁移最关键的查重边界如下：</p>
+<table><thead><tr><th>方向</th><th>已有强相关工作</th><th>对新 idea 的约束</th></tr></thead><tbody><tr><td>Augmentation + contrastive</td><td>UGCL, EDA-GCL, GCL-JAM, GCA, AutoGCL</td><td>不能只提出新的 edge/feature augmentation policy。</td></tr><tr><td>Masked modeling</td><td>GraphMAE, GraphMAE2, structure-aware curriculum MGAE, TEDMAE</td><td>不能只重建 raw feature、edge 或普通 hidden representation。</td></tr><tr><td>Mixup/CutMix</td><td>GraphMixup, AGMixup</td><td>subgraph/node mixup 已有，必须有明确新机制。</td></tr><tr><td>Distillation / DINO</td><td>BGRL, graph self-distillation, GraphDINO-style work</td><td>不能只是 EMA teacher + multi-view。</td></tr><tr><td>Multi-scale / token graph Transformer</td><td>NAGphormer, Tokenphormer, SwapGT, SIGN/GAMLP/MixHop</td><td>新方法必须区别于 hop-token / walk-token / fixed multi-hop concat。</td></tr><tr><td>Message dropping / erasing</td><td>DropEdge, DropNode, DropMessage, GRAND consistency</td><td>普通 message erasing 不够新。</td></tr><tr><td>Test-time adaptation</td><td>GraphTTA, MATCHA, ASSESS</td><td>TTA 不是本项目当前最佳正向主线。</td></tr></tbody></table>
+<h2 id="cv-to-gnn-mapping">CV-to-GNN Mapping</h2>
+<table><thead><tr><th>CV Technique</th><th>Core Mechanism</th><th>Graph Analogue</th><th>Expected Node Classification Benefit</th><th>Risks</th><th>Pilot Design</th></tr></thead><tbody><tr><td>ViT token merging/pruning</td><td>合并冗余 token，保留关键 token</td><td>每个节点的 incoming neighbor messages</td><td>减少冗余同配消息，保留 boundary/heterophily evidence</td><td>Tokenphormer/SwapGT/NAGphormer 撞车</td><td>BPMC Gate0</td></tr><tr><td>Cutout / random erasing</td><td>擦除高贡献或局部区域防捷径</td><td>擦除高贡献 neighbor message</td><td>降低对 hub 或错误邻居依赖</td><td>DropMessage/EDA-GCL 已近</td><td>只作 ablation，不作主线</td></tr><tr><td>MAE</td><td>高比例 mask + reconstruction</td><td>masked edge/message/ego context</td><td>更强自监督表征</td><td>GraphMAE 系列极强</td><td>除非 delta prediction 明显赢 GraphMAE</td></tr><tr><td>DINO multi-crop</td><td>EMA teacher + local/global crop consistency</td><td>local ego crop vs PPR/global crop</td><td>无 negatives，可能形成类簇</td><td>BGRL/GraphDINO/GraphMAE 包装风险</td><td>tiny pilot only</td></tr><tr><td>FPN</td><td>多尺度 top-down residual fusion</td><td>raw/1-hop/2-hop/PPR/community token</td><td>融合同配与异配尺度</td><td>SIGN/GAMLP/MixHop 撞车</td><td>不推荐作主线</td></tr><tr><td>RandAugment/AugMix</td><td>多增强链 + consistency</td><td>propagation operator chain mix</td><td>跨同配/异配更稳</td><td>GCA/JOAO/UGCL/AutoGCL 拥挤</td><td>低优先级插件</td></tr><tr><td>Label smoothing/calibration</td><td>防过度自信</td><td>ambiguity-aware smoothing</td><td>改善 boundary nodes</td><td>可能只改 ECE 不改 accuracy</td><td>不推荐主线</td></tr></tbody></table>
+<h2 id="ranked-ideas">Ranked Ideas</h2>
+<table><thead><tr><th style="text-align:right">Rank</th><th>Idea</th><th>CV Source</th><th>Status</th><th>Rationale</th></tr></thead><tbody><tr><td style="text-align:right">1</td><td><strong>BPMC: Boundary-Preserving Message Coarsening</strong></td><td>ViT token merging/pruning</td><td><strong>RECOMMENDED, Gate0-only</strong></td><td>有机制差异：compress redundant homophilic messages while preserving boundary messages。Novelty 中等，正向潜力中等。</td></tr><tr><td style="text-align:right">2</td><td>GraphDINO-MultiCrop</td><td>DINO self-distillation + multi-crop</td><td>BACKUP / tiny pilot only</td><td>可能减少 false negatives，但很容易被读成 BGRL + better graph views。</td></tr><tr><td style="text-align:right">3</td><td>DeltaMAE</td><td>MAE + task delta prediction</td><td>HOLD</td><td>若完全防 label leakage 且显著赢 GraphMAE/KD 才有意义；默认风险偏高。</td></tr><tr><td style="text-align:right">4</td><td>Boundary Message Erasing</td><td>Cutout / random erasing</td><td>ELIMINATED as main route</td><td>DropMessage/DropEdge/EDA-GCL/GRAND consistency 太近，只能作 BPMC ablation。</td></tr><tr><td style="text-align:right">5</td><td>Propagation AugMix</td><td>AugMix / RandAugment</td><td>HOLD</td><td>直观但 augmentation policy 空间拥挤，容易变成 GCA/JOAO/UGCL 变体。</td></tr><tr><td style="text-align:right">6</td><td>HardNodeReplay</td><td>hard example mining</td><td>HOLD</td><td>与 UGCL uncertainty/hard node weighting 近，适合作插件。</td></tr><tr><td style="text-align:right">7</td><td>BalancedPrototypeRefine</td><td>class-balanced pseudo-label refinement</td><td>HOLD</td><td>class imbalance/self-training 图学习已有较多工作。</td></tr><tr><td style="text-align:right">8</td><td>GraphFPN-Residual</td><td>FPN / multi-scale fusion</td><td>ELIMINATED as paper</td><td>SIGN/GAMLP/MixHop/H2GCN/APPNP/PPRGo 和 Tokenphormer Hop2Token 太近。</td></tr><tr><td style="text-align:right">9</td><td>Test-Time EgoNorm</td><td>TTA</td><td>HOLD</td><td>GraphTTA/MATCHA/ASSESS 已强相关，且目标偏 shift robustness。</td></tr><tr><td style="text-align:right">10</td><td>EgoDomainRand</td><td>domain generalization</td><td>HOLD</td><td>如果 clean accuracy 不涨，只能变成 robustness paper。</td></tr><tr><td style="text-align:right">11</td><td>AnchorContextCutMix</td><td>CutMix/Mixup</td><td>ELIMINATED as main route</td><td>GraphMixup/AGMixup 已覆盖 node/subgraph mixup。</td></tr><tr><td style="text-align:right">12</td><td>AmbiguitySmoothing</td><td>label smoothing/calibration</td><td>ELIMINATED as main route</td><td>很可能只改善 calibration，不支撑方法主张。</td></tr></tbody></table>
+<h2 id="recommended-idea-bpmc">Recommended Idea: BPMC</h2>
+<h3 id="method">Method</h3>
+<p><strong>Boundary-Preserving Message Coarsening for Node Classification</strong>:</p>
+<ol><li>对每个目标节点 <code>i</code>，把每条 incoming edge <code>j -&gt; i</code> 的消息编码成 message token，例如 <code>m_ij = phi(x_i, x_j, edge_attr, structural_stats)</code>。</li><li>在 ego-network 内进行 label-free token coarsening：用 feature similarity、message cosine、degree/homophily proxy 等指标把冗余同配消息合并为少量 consensus prototypes。</li><li>同时显式保留少量 high-discrepancy boundary tokens：这些 token 与中心节点、ego 均值或 consensus prototype 差异较大，普通 mean aggregation 最容易把它们抹掉。</li><li>用小型 attention/readout 聚合 <code>[center token, consensus message tokens, boundary message tokens]</code>，输出节点表示或分类 logits。</li></ol>
+<h3 id="thesis">Thesis</h3>
+<p>Node classification does not need to attend to every neighbor message. It needs a bounded local evidence set: compress redundant homophilic messages into consensus prototypes, while explicitly preserving high-discrepancy boundary messages that averaging would erase.</p>
+<h3 id="why-it-might-improve-node-classification">Why It Might Improve Node Classification</h3>
+<p>普通 GNN 聚合把邻居消息等权或软权平均，容易在两类场景出问题：同配区域中大量重复邻居造成冗余和 over-smoothing，异配/边界区域中少量关键反例消息被平均掉。BPMC 的核心不是“加速 token pruning”，而是把 node-wise local evidence budget 变成归纳偏置：冗余消息合并，边界消息保留。</p>
+<h3 id="novelty-boundary">Novelty Boundary</h3>
+<table><thead><tr><th>Prior</th><th>Overlap</th><th>BPMC must differ by</th></tr></thead><tbody><tr><td>Tokenphormer</td><td>多 token graph Transformer node classification</td><td>BPMC 不生成 walk/hop/SGPM token，而是 coarsen per-node incoming message tokens。</td></tr><tr><td>NAGphormer / SwapGT</td><td>tokenized graph Transformer / token sequence augmentation</td><td>BPMC 的核心是 local message budget 和 boundary preservation，不是 token sequence construction。</td></tr><tr><td>Redundancy-Free Message Passing</td><td>message redundancy</td><td>BPMC 必须展示 boundary token preservation 的独立贡献，而不只是减少冗余。</td></tr><tr><td>GAT / heterophily-aware attention</td><td>edge/message reweighting</td><td>BPMC 不是单边权重，而是 coarsening redundant messages into prototypes + preserving high-discrepancy messages。</td></tr><tr><td>SIGN/GAMLP/MixHop</td><td>multi-hop feature concat/fusion</td><td>BPMC 在每个 ego 的 message level 操作，不是固定 propagation basis concat。</td></tr><tr><td>DropMessage/DropEdge</td><td>message/edge dropping</td><td>BPMC 保留 boundary messages，不是随机或贡献式删除。</td></tr></tbody></table>
+<h3 id="strict-gate0--bounded-rescue-plan">Strict Gate0 + Bounded Rescue Plan</h3>
+<p><strong>Datasets</strong>:</p>
+<ul><li>Homophily: Cora, CiteSeer, PubMed.</li><li>Heterophily / low homophily: Actor, Chameleon, Squirrel.</li><li>Use fixed local protocols where available: random 10/10/80 for homophily, Geom-GCN 48/32/20 for heterophily.</li></ul>
+<p><strong>Baselines / killers</strong>:</p>
+<ul><li><code>raw_x_lr</code></li><li><code>basis_concat_lr</code></li><li><code>best_single_basis_block_lr</code></li><li>GCN, GAT, GraphSAGE</li><li>full neighbor attention variant without coarsening</li><li>random coarsening</li><li>coarsening without boundary preservation</li><li>boundary tokens only</li><li>BGRL-lite, GraphMAE-lite, GRACE-lite if using SSL/frozen embedding evaluation</li><li>Tokenphormer or a lightweight tokenized graph Transformer control if feasible</li></ul>
+<p><strong>BPMC variants</strong>:</p>
+<ul><li><code>bpmc_k2</code></li><li><code>bpmc_k4</code></li><li><code>bpmc_no_boundary</code></li><li><code>bpmc_random_merge</code></li><li><code>bpmc_full_attention</code></li><li><code>bpmc_consensus_only</code></li><li><code>bpmc_boundary_only</code></li></ul>
+<p><strong>PASS only if all hold</strong>:</p>
+<ul><li>Macro mean beats <code>max(raw_x_lr, basis_concat_lr, best_single_basis_block_lr)</code> by at least +0.5pp on Gate0.</li><li>At least 4/6 datasets improve over the best direct control.</li><li>At least 2/3 heterophily datasets improve.</li><li><code>bpmc_k2/k4</code> beats <code>full_attention</code> or matches it with meaningfully lower compute.</li><li><code>no_boundary</code> and <code>random_merge</code> are clearly worse than full BPMC.</li><li>Gains are not explained by parameter count; match params with attention/control variants.</li></ul>
+<p><strong>Gate miss if any hold</strong>:</p>
+<ul><li><code>basis_concat_lr</code> or full attention matches BPMC.</li><li>Gains appear only on one dataset or only under one tuned <code>K</code>.</li><li>Boundary preservation ablation does not matter.</li><li>Method needs label-derived homophily or test-label leakage.</li><li>The result is only speed/efficiency without accuracy gain.</li></ul>
+<p>Gate miss 之后先分型，不立即放弃。允许 rescue 的前提是至少有一个可修复信号，例如：full BPMC 在多个数据集上优于 <code>random_merge/no_boundary</code>，macro mean 接近 direct-control threshold 但有少数数据集 collapse，或 boundary scoring / coarsening metric / token budget 明显设错。Rescue 最多 2 轮，每轮必须写清一个 hypothesis、一个最小改动和一个预期结果，并用同一 Gate0 comparison set 复测。若 rescue 后仍被 direct controls/full attention 追平，boundary ablation 仍无效，或收益依赖 dataset-specific tuning，则停止或 pivot。</p>
+<h2 id="deep-review-summary">Deep Review Summary</h2>
+<p>Codex reviewer <code>019ee62b-b73a-7e00-ba7a-dca95ceaeac7</code> rated BPMC:</p>
+<ul><li>Novelty: 5/10</li><li>Positive-method potential: 6/10</li><li>Verdict: Weak Go / strict Gate0</li></ul>
+<p>The reviewer explicitly warned that all candidates are risky. The defensible path is to narrow the thesis to <strong>boundary-preserving local message budget</strong> and treat Gate0 failure as a bounded triage point: rescue only if the failure has a concrete fix and partial positive signal, otherwise stop or pivot.</p>
+<h2 id="eliminated--demoted-ideas">Eliminated / Demoted Ideas</h2>
+<table><thead><tr><th>Route</th><th>Status</th><th>Reason</th></tr></thead><tbody><tr><td>ACR-GCL</td><td>stopped</td><td>Gate0 does not support broad method improvement.</td></tr><tr><td>GateMix-GCL</td><td>stopped</td><td>Gate0 accuracy-first fail.</td></tr><tr><td>GSC-GCL</td><td>stopped</td><td>Gate0 fail, no accuracy signal.</td></tr><tr><td>RawSafe TRAIL-SSL</td><td>stopped</td><td>Gate0 fail, macro mean far below direct controls.</td></tr><tr><td>ProbeSketch-SSL</td><td>stopped</td><td>Gate0 fail on Cora; far below basis and SSL controls.</td></tr><tr><td>DeltaMAE</td><td>hold</td><td>Too close to GraphMAE/KD unless empirical signal is surprisingly strong.</td></tr><tr><td>Boundary Message Erasing</td><td>eliminated as main</td><td>Too close to DropMessage/DropEdge/EDA-GCL.</td></tr><tr><td>GraphFPN-Residual</td><td>eliminated as main</td><td>Too close to SIGN/GAMLP/MixHop/NAGphormer.</td></tr><tr><td>AnchorContextCutMix</td><td>eliminated as main</td><td>Too close to GraphMixup/AGMixup.</td></tr></tbody></table>
+<h2 id="refined-proposal">Refined Proposal</h2>
+<ul><li>Proposal: <code>refine-logs/FINAL_PROPOSAL.md</code></li><li>Review summary: <code>refine-logs/REVIEW_SUMMARY.md</code></li><li>Experiment plan: <code>refine-logs/EXPERIMENT_PLAN.md</code></li><li>Tracker: <code>refine-logs/EXPERIMENT_TRACKER.md</code></li><li>Pipeline summary: <code>refine-logs/PIPELINE_SUMMARY.md</code></li></ul>
+<h2 id="sources-used">Sources Used</h2>
+<ul><li><a href="https://www.ijcai.org/proceedings/2025/629">UGCL, IJCAI 2025</a></li><li><a href="https://ojs.aaai.org/index.php/AAAI/article/view/39085">EDA-GCL, AAAI 2026</a></li><li><a href="https://proceedings.mlr.press/v267/li25ct.html">Structure-aware Curriculum Masked Graph Autoencoder, ICML 2025</a></li><li><a href="https://arxiv.org/abs/2412.15302">Tokenphormer, arXiv 2024 / AAAI 2025</a></li><li><a href="https://arxiv.org/abs/2412.08144">AGMixup, arXiv 2024</a></li><li><a href="https://arxiv.org/abs/2503.12563">DoG, arXiv 2025</a></li><li><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/8f41d5802bea87ab45425fbcf78349c0-Paper-Conference.pdf">MATCHA, ICLR 2025</a></li><li><a href="https://arxiv.org/abs/1710.09412">mixup, ICLR 2018</a></li><li><a href="https://arxiv.org/abs/1905.04899">CutMix, ICCV 2019</a></li><li><a href="https://arxiv.org/abs/2111.06377">MAE, CVPR 2022</a></li><li><a href="https://arxiv.org/abs/2104.14294">DINO, ICCV 2021</a></li><li><a href="https://arxiv.org/abs/1909.13719">RandAugment, NeurIPS 2020</a></li><li><a href="https://openreview.net/forum?id=WO4BCqEyWc">CASSLE / augmentation-aware conditioned projector</a></li><li>Local: <code>research-wiki/query_pack.md</code>, <code>literature/gcl-node-classification-review.md</code>, <code>benchmark/gcl_node_classification_2025_2026_random10_10_80_and_geomgcn.md</code></li></ul>
+<h2 id="next-steps">Next Steps</h2>
+<ol><li>Implement a minimal BPMC Gate0 in <code>experiments/bpmc_message_coarsening/</code>.</li><li>Run single-split smoke on Cora, CiteSeer, Actor, Chameleon, Squirrel first.</li><li>If smoke misses Gate0, run Gate miss triage and allow at most 2 minimal rescue iterations if there is a concrete fixable hypothesis.</li><li>If positive after original or rescued Gate0, expand to 3-5 seeds/splits and run <code>/result-to-claim</code> before any paper planning.</li></ol>
+<h2 id="下一步命令">下一步命令</h2>
+<pre><code class="language-text">[$experiment-bridge](/root/aris_repo/skills/skills-codex/experiment-bridge/SKILL.md) 基于 BPMC strict Gate0 EXPERIMENT_PLAN，实现并运行 M0/M1 pilot</code></pre>
+
+<footer class="aris-footer">
+  Generated by <a href="https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/render-html/SKILL.md">ARIS <code>/render-html</code></a> ·
+  source path <code>idea-stage/IDEA_REPORT.md</code> ·
+  SHA256 <code>32d15db6bd0b</code> ·
+  generated at 2026-06-20 18:12 UTC.
+  This is a generated view — edit the source Markdown, then re-render.
+</footer>
+</main>
+
+</div>
+</body>
+</html>

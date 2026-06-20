@@ -1,0 +1,10 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_decouple_smoke_20260620_104337",
+  "scope": "Gate 0 G0-R016 to G0-R019 only; no G0-R020+, no M2/M3 main experiments",
+  "num_runs": 4,
+  "completed": 4,
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_decouple_smoke_20260620_104337/summary.csv",
+  "history_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_decouple_smoke_20260620_104337/history.csv",
+  "analysis_json": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_decouple_smoke_20260620_104337/G0-R016_to_G0-R019_analysis.json",
+  "far_setting": "off_for_isolation"
+}

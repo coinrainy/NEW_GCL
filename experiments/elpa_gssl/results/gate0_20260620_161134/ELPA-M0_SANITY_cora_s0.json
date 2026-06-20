@@ -1,0 +1,20 @@
+{
+  "mode": "data_sanity",
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "train_size": 270,
+  "val_size": 270,
+  "test_size": 2168,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "ELPA-M0_SANITY_cora_s0",
+  "uses_labels_for_training": false,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/elpa_gssl/elpa_gssl_pilot.py --mode data_sanity --dataset cora --split_id 0 --seed 0 --output /root/autodl-tmp/NEW_GCL/experiments/elpa_gssl/results/gate0_20260620_161134/ELPA-M0_SANITY_cora_s0.json --device cuda:0 --run_id ELPA-M0_SANITY_cora_s0",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"cora\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2708,\n  \"num_edges\": 10556,\n  \"num_features\": 1433,\n  \"num_classes\": 7,\n  \"train_size\": 270,\n  \"val_size\": 270,\n  \"test_size\": 2168,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"ELPA-M0_SANITY_cora_s0\",\n  \"uses_labels_for_training\": false\n}",
+  "wall_sec": 5.189256671816111
+}

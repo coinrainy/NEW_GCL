@@ -1,0 +1,39 @@
+{
+  "run_id": "G0-R009",
+  "scope": "Gate 0 offline edge-quality audit only: G0-R004 to G0-R009",
+  "results_dir": "experiments/acr_gcl/results/gate0_edge_audit_smoke",
+  "num_runs": 14,
+  "completed": 14,
+  "dataset_verdicts": {
+    "actor": {
+      "original_label_consistency_mean": 0.2167373150587082,
+      "best_control_config": "single_x",
+      "best_control_semantic_label_consistency_mean": 0.23966844379901886,
+      "best_acr_config": "soft_gate_far005",
+      "best_acr_semantic_label_consistency_mean": 0.24657805263996124,
+      "best_acr_minus_original": 0.029840737581253052,
+      "best_acr_minus_best_control": 0.006909608840942383,
+      "best_acr_avg_semantic_degree_mean": 5.325526315789474,
+      "best_acr_degree_cv_mean": 0.21994391083717346
+    },
+    "chameleon": {
+      "original_label_consistency_mean": 0.229925736784935,
+      "best_control_config": "single_g",
+      "best_control_semantic_label_consistency_mean": 0.533250093460083,
+      "best_acr_config": "soft_gate_far005",
+      "best_acr_semantic_label_consistency_mean": 0.5856147408485413,
+      "best_acr_minus_original": 0.35568900406360626,
+      "best_acr_minus_best_control": 0.05236464738845825,
+      "best_acr_avg_semantic_degree_mean": 10.331137461572244,
+      "best_acr_degree_cv_mean": 0.07062768191099167
+    }
+  },
+  "proxy_correlations_spearman": {
+    "teacher_overlap": 0.8454027929649519,
+    "effective_fusion_alpha": -0.8911327886790069,
+    "avg_semantic_degree": -0.6269355057278587,
+    "semantic_source_degree_cv": -0.6470588235294118,
+    "candidate_bin4_fraction": 0.7700513795421218
+  },
+  "note": "所有 label consistency 只用于离线诊断，不参与边构造、训练或配置自动选择。"
+}

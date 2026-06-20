@@ -1,0 +1,20 @@
+{
+  "mode": "data_sanity",
+  "dataset": "citeseer",
+  "split_id": 1,
+  "seed": 1,
+  "num_nodes": 3312,
+  "num_edges": 9072,
+  "num_features": 3703,
+  "num_classes": 6,
+  "train_size": 331,
+  "val_size": 331,
+  "test_size": 2650,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "PROBESKETCH-M1_SANITY_citeseer_s1",
+  "uses_labels_for_training": false,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python3 /root/autodl-tmp/NEW_GCL/experiments/probesketch_ssl/probesketch_ssl_pilot.py --mode data_sanity --dataset citeseer --split_id 1 --seed 1 --output experiments/probesketch_ssl/results/gate0_20260621_m1/PROBESKETCH-M1_SANITY_citeseer_s1.json --device cuda:0 --run_id PROBESKETCH-M1_SANITY_citeseer_s1",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"citeseer\",\n  \"split_id\": 1,\n  \"seed\": 1,\n  \"num_nodes\": 3312,\n  \"num_edges\": 9072,\n  \"num_features\": 3703,\n  \"num_classes\": 6,\n  \"train_size\": 331,\n  \"val_size\": 331,\n  \"test_size\": 2650,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"PROBESKETCH-M1_SANITY_citeseer_s1\",\n  \"uses_labels_for_training\": false\n}",
+  "wall_sec": 6.134548267349601
+}

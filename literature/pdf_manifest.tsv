@@ -1,0 +1,16 @@
+paper_key	title	local_pdf	source_pdf
+velickovic2019deep	Deep Graph Infomax	literature/pdfs/1809.10341.pdf	https://arxiv.org/pdf/1809.10341.pdf
+hassani2020contrastive	Contrastive Multi-View Representation Learning on Graphs	literature/pdfs/2006.05582.pdf	https://arxiv.org/pdf/2006.05582.pdf
+you2020graphcl	Graph Contrastive Learning with Augmentations	literature/pdfs/2010.13902.pdf	https://arxiv.org/pdf/2010.13902.pdf
+zhu2021gca	Graph Contrastive Learning with Adaptive Augmentation	literature/pdfs/2010.14945.pdf	https://arxiv.org/pdf/2010.14945.pdf
+you2021joao	Graph Contrastive Learning Automated	literature/pdfs/you2021_graph_contrastive_learning_automated.pdf	https://proceedings.mlr.press/v139/you21a/you21a.pdf
+suresh2021adgcl	Adversarial Graph Augmentation to Improve Graph Contrastive Learning	literature/pdfs/suresh2021_adversarial_graph_augmentation.pdf	https://openreview.net/pdf?id=ioyq7NsR1KJ
+zhu2021empirical	An Empirical Study of Graph Contrastive Learning	literature/pdfs/zhu2021_empirical_study_graph_contrastive_learning.pdf	https://openreview.net/pdf?id=UuUbIYnHKO
+thakoor2022bgrl	Large-Scale Representation Learning on Graphs via Bootstrapping	literature/pdfs/2102.06514.pdf	https://arxiv.org/pdf/2102.06514.pdf
+wang2022afgcl	Augmentation-Free Graph Contrastive Learning with Performance Guarantee	literature/pdfs/2204.04874.pdf	https://arxiv.org/pdf/2204.04874.pdf
+ju2024survey	Towards Graph Contrastive Learning: A Survey and Beyond	literature/pdfs/2405.11868.pdf	https://arxiv.org/pdf/2405.11868.pdf
+chen2024polygcl	PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters	literature/pdfs/chen2024_polygcl.pdf	https://openreview.net/pdf?id=y21ZO6M86t
+zhuo2024rosen	Graph Contrastive Learning Reimagined: Exploring Universality	literature/pdfs/zhuo2024_rosen.pdf	https://openreview.net/pdf?id=MsQd9Gi33L
+fang2024gaugllm	GAugLLM: Improving Graph Contrastive Learning for Text-Attributed Graphs with Large Language Models	literature/pdfs/2406.11945.pdf	https://arxiv.org/pdf/2406.11945.pdf
+yang2025gcljam	Graph Contrastive Learning with Joint Spectral Augmentation of Attribute and Topology	literature/pdfs/yang2025_gcl_jam.pdf	https://ojs.aaai.org/index.php/AAAI/article/view/35506/37661
+wang2025khangcl	Khan-GCL: Kolmogorov-Arnold Network Based Graph Contrastive Learning with Hard Negatives	literature/pdfs/2505.15103.pdf	https://arxiv.org/pdf/2505.15103.pdf

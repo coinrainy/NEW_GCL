@@ -1,0 +1,105 @@
+# Research Wiki Log
+
+_Append-only timeline._
+- `2026-06-17T16:10:04Z` Wiki initialized
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:velikovi2018_deep_graph_infomax (arxiv:1809.10341)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:hassani2020_contrastive_multiview_representation (arxiv:2006.05582)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:you2020_graph_contrastive_learning (arxiv:2010.13902)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:zhu2020_graph_contrastive_learning (arxiv:2010.14945)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:thakoor2021_largescale_representation_learning (arxiv:2102.06514)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:wang2022_augmentationfree_graph_contrastive (arxiv:2204.04874)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:ju2024_towards_graph_contrastive (arxiv:2405.11868)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:fang2024_gaugllm_improving_graph (arxiv:2406.11945)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:wang2025_khangcl_kolmogorovarnold_network (arxiv:2505.15103)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:you2021_graph_contrastive_learning (arxiv:)
+- `2026-06-17T16:24:24Z` ingest_paper: ingested paper:suresh2021_adversarial_graph_augmentation (arxiv:)
+- `2026-06-17T16:24:25Z` ingest_paper: ingested paper:zhu2021_empirical_study_graph (arxiv:)
+- `2026-06-17T16:24:25Z` ingest_paper: ingested paper:chen2024_polygcl_graph_contrastive (arxiv:)
+- `2026-06-17T16:24:25Z` ingest_paper: ingested paper:zhuo2024_graph_contrastive_learning (arxiv:)
+- `2026-06-17T16:24:25Z` ingest_paper: ingested paper:yang2025_graph_contrastive_learning (arxiv:)
+- `2026-06-17T16:24:25Z` research-lit: completed graph contrastive learning literature review; added topic page, gaps, and core paper nodes
+- `2026-06-17T16:25:46Z` research-lit: finalized GCL topic source links and rebuilt index/query_pack
+- `2026-06-17T16:26:18Z` research-lit: compressed GCL gap_map for complete query_pack ingestion
+- `2026-06-17T16:26:43Z` research-lit: finalized compact GCL gaps under query_pack window
+- `2026-06-17T16:27:01Z` research-lit: verified GCL gaps fit query_pack
+- `2026-06-17T16:29:18Z` research-lit step5: saved GCL literature review and BibTeX under literature/
+- `2026-06-17T16:35:38Z` research-lit step5: downloaded 15 GCL PDFs and linked local_pdf paths
+- `2026-06-17T16:36:42Z` research-lit step5: added PDF manifest and linked all 15 local PDFs
+- `2026-06-17T17:04:35Z` ingest_paper: ingested paper:peng2020_graph_representation_learning (arxiv:2002.01169)
+- `2026-06-17T17:04:36Z` ingest_paper: ingested paper:qiu2020_gcc_graph_contrastive (arxiv:2006.09963)
+- `2026-06-17T17:04:36Z` ingest_paper: ingested paper:zhu2020_deep_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:37Z` ingest_paper: ingested paper:xu2021_infogcl_informationaware_graph (arxiv:2110.15438)
+- `2026-06-17T17:04:37Z` ingest_paper: ingested paper:tong2021_directed_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:38Z` ingest_paper: ingested paper:zhang2021_from_canonical_correlation (arxiv:2106.12484)
+- `2026-06-17T17:04:39Z` ingest_paper: ingested paper:bielak2021_graph_barlow_twins (arxiv:2106.02466)
+- `2026-06-17T17:04:39Z` ingest_paper: ingested paper:mo2022_simple_unsupervised_graph (arxiv:)
+- `2026-06-17T17:04:40Z` ingest_paper: ingested paper:li2022_let_invariant_rationale (arxiv:2206.07869)
+- `2026-06-17T17:04:40Z` ingest_paper: ingested paper:qian2022_comodality_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:41Z` ingest_paper: ingested paper:hou2022_graphmae_selfsupervised_masked (arxiv:2205.10803)
+- `2026-06-17T17:04:42Z` ingest_paper: ingested paper:yu2022_xsimgcl_towards_extremely (arxiv:2209.02544)
+- `2026-06-17T17:04:42Z` ingest_paper: ingested paper:cai2023_lightgcl_simple_yet (arxiv:)
+- `2026-06-17T17:04:42Z` ingest_paper: ingested paper:lin2023_gcensor_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:43Z` ingest_paper: ingested paper:yang2023_graph_contrastive_learning (arxiv:2303.06344)
+- `2026-06-17T17:04:43Z` ingest_paper: ingested paper:ko2023_universal_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:44Z` ingest_paper: ingested paper:hou2023_graphmae2_decodingenhanced_masked (arxiv:)
+- `2026-06-17T17:04:44Z` ingest_paper: ingested paper:submission2022_rethinking_temperature_graph (arxiv:)
+- `2026-06-17T17:04:45Z` ingest_paper: ingested paper:guerranti2023_adversarial_robustness_graph (arxiv:2311.17853)
+- `2026-06-17T17:04:45Z` ingest_paper: ingested paper:chen2025_improving_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:45Z` ingest_paper: ingested paper:li2025_uncertaintyguided_graph_contrastive (arxiv:)
+- `2026-06-17T17:04:45Z` ingest_paper: ingested paper:yang2025_universal_graph_selfcontrastive (arxiv:)
+- `2026-06-17T17:04:45Z` ingest_paper: ingested paper:chen2025_beyond_homophily_graph (arxiv:)
+- `2026-06-17T17:04:46Z` ingest_paper: ingested paper:xu2024_why_does_dropping (arxiv:2412.08128)
+- `2026-06-17T17:13:10Z` ingest_paper: ingested paper:wang2025_diffusion_graph_augmentation (arxiv:2503.12563)
+- `2026-06-17T17:13:11Z` ingest_paper: ingested paper:niu2023_affinity_uncertaintybased_hard (arxiv:2301.13340)
+- `2026-06-17T17:13:12Z` ingest_paper: ingested paper:li2024_edge_contrastive_learning (arxiv:2412.11075)
+- `2026-06-17T17:13:13Z` ingest_paper: ingested paper:chen2020_learning_node_representations (arxiv:2008.11416)
+- `2026-06-17T17:13:15Z` ingest_paper: ingested paper:hu2025_mitigating_degree_bias (arxiv:2506.05214)
+- `2026-06-17T17:13:16Z` ingest_paper: ingested paper:zeng2022_imgcl_revisiting_graph (arxiv:2205.11332)
+- `2026-06-17T17:13:17Z` ingest_paper: ingested paper:tan2022_supervised_graph_contrastive (arxiv:2203.15936)
+- `2026-06-17T17:13:18Z` ingest_paper: ingested paper:yang2022_generating_counterfactual_hard (arxiv:2207.00148)
+- `2026-06-17T17:13:20Z` ingest_paper: ingested paper:zhu2021_structureaware_hard_negative (arxiv:2108.13886)
+- `2026-06-17T17:13:21Z` ingest_paper: ingested paper:micheli2023_addressing_heterophily_node (arxiv:2305.08233)
+- `2026-06-17T17:16:29Z` ingest_paper: ingested paper:zhao2025_negative_metric_learning (arxiv:2505.10307)
+- `2026-06-18T02:00:00Z` idea-discovery: proposed idea:nir_gcl_neighborhood_inconsistency_routing; refined R2-GCL into NIR-GCL after external reviewer critique; wrote IDEA_REPORT, FINAL_PROPOSAL, EXPERIMENT_PLAN, and EXPERIMENT_TRACKER
+- `2026-06-18T02:32:00Z` research-review: Claude MCP review for NIR-GCL attempted three times but did not complete due gateway failures/timeouts; wrote review-stage/RESEARCH_REVIEW.md with job IDs and rerun prompt
+- `2026-06-18T02:37:00Z` research-review: Claude MCP retry succeeded for NIR-GCL; verdict = conditional go / borderline reject as pure method, recommends diagnostic-leaning hybrid framing; saved traces under .aris/traces/research-review/2026-06-18_run01/
+- `2026-06-18T02:53:30Z` idea-discovery: generated method-focused ACR-GCL idea; eliminated PGR-GCL due self-confirmation risk; Claude reviewer rated ACR-GCL as cautiously worth continuing; wrote updated IDEA_REPORT, FINAL_PROPOSAL, EXPERIMENT_PLAN, EXPERIMENT_TRACKER, and wiki idea card
+- `2026-06-18T06:22:52Z` research-review: checked ACR-GCL formulas and training steps with Claude MCP; found fixable gaps in teacher definition, stop-gradient, score normalization, thresholds, anti-collapse, and candidate-edge complexity; wrote review-stage/ACR_GCL_FORMULA_REVIEW.md
+- `2026-06-18T06:30:12Z` experiment-plan: rewrote ACR-GCL first-version experiment roadmap around claims, reviewer fixes, minimal closed-loop pilot, mechanism ablations, simplicity checks, and self-confirmation diagnostics; updated refine-logs/EXPERIMENT_PLAN.md and EXPERIMENT_TRACKER.md
+- `2026-06-20T06:53:01Z` experiment-bridge: implemented ACR-GCL M0/M1 pilot code, passed local and Claude code review retry, ran 66/66 sanity and pilot jobs; M0 passed but M1 did not meet continue-to-full-deployment gate, so results recommend mechanism revision before M2/M3
+- `2026-06-20T07:26:01Z` experiment-bridge: fixed ACR-GCL-min with soft-fusion dual teachers, E_far remote positive loss, aligned random_same edge counts, and --only_m1 runner; Claude MCP found no blocking issues; reran M1 60/60, with gains on Squirrel and Cora-50% but insufficient Actor/Chameleon performance for M2/M3 expansion
+- `2026-06-20T07:54:53Z` experiment-bridge: added adaptive_global fusion alpha and mutual_x-gated E_far for ACR-GCL-min; Claude MCP review succeeded after retry and found no blocking issues; targeted 24-run check improved Chameleon to 29.75 and Squirrel to 28.53 but still did not pass the B1 continuation gate
+- `2026-06-20T08:06:39Z` experiment-bridge: added soft_gate/soft_topk semantic selection and overlap_scaled far loss; Claude MCP found no blocking issues; targeted fix 2 completed 48/48, improving Chameleon to 31.21 and Squirrel to 29.55, but Actor and Cora-50% remain below strong Single-X baselines
+- `2026-06-20T09:33:53Z` result-to-claim: ACR-GCL M1 and targeted fixes reviewed by Claude Opus 4.8; verdict=partial, route=narrow_claim, broad accuracy claim not supported, self-confirmation mechanism supported.
+- `2026-06-20T11:00:13Z` result-to-claim: exp:acr_gcl_gate0_result_to_claim_20260620 verdict=no_for_method_claim route=narrow_to_diagnostic_negative for idea:acr_gcl_anti_confirmation_rewiring
+- `2026-06-20T11:25:48Z` idea-discovery: proposed idea:gsc_gcl_graph_similarity_calibrated as positive-method Gate 0 candidate; backup idea:gatemix_gcl_feature_graph_reliability_gate; reviewer route Codex sub-agent 019ee4c1-2c8d-7650-bddd-cbfc4aa2aabc
+- `2026-06-20T11:28:24Z` idea-discovery recorded GSC-GCL positive-method Gate 0 candidate and GateMix-GCL backup
+- `2026-06-20T14:25:02Z` wiki-repair: backfilled missing idea status logs for CoDe-GCL backup, GSC-GCL Gate0 failure, GateMix-GCL Gate0 failure, and RawSafe TRAIL Gate0-planned candidate
+- `2026-06-20T14:25:03Z` wiki-repair: rebuilt query_pack/index after fixing status counting and line-safe query_pack truncation
+- `2026-06-20T14:25:48Z` wiki-repair: refreshed query_pack with newest-first relationship ordering
+- `2026-06-20T16:53:47Z` 2026-06-21: ProbeSketch-SSL selected as Gate0-only positive-method candidate after LCD/COMPASS no-training sanity failed; COMPASS compatibility route stopped, basis_concat_lr promoted to killer teacher baseline.
+- `2026-06-20T17:42:54Z` experiment-bridge: ProbeSketch-SSL Gate0 failed; stopped early after Cora three splits and updated idea card, experiment node, findings, and manifest
+## 2026-06-21
+
+- Added `idea:bpmc_boundary_message_coarsening` as a weak-go / strict Gate0-only CV-to-GNN candidate after ProbeSketch Gate0 failure.
+- Reviewer source: `multi_agent_v1.spawn_agent`, agent `019ee62b-b73a-7e00-ba7a-dca95ceaeac7`, reasoning effort `xhigh`.
+- `2026-06-20T18:46:18Z` wiki-enrich: enriched paper:bielak2021_graph_barlow_twins from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:18Z` wiki-enrich: enriched paper:cai2023_lightgcl_simple_yet from arxiv-api-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:18Z` wiki-enrich: enriched paper:chen2020_learning_node_representations from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:chen2024_polygcl_graph_contrastive from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:chen2025_beyond_homophily_graph from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:chen2025_improving_graph_contrastive from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:fang2024_gaugllm_improving_graph from page-abstract-fallback (filled 10/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:guerranti2023_adversarial_robustness_graph from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:hassani2020_contrastive_multiview_representation from page-abstract-fallback (filled 10/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:hou2022_graphmae_selfsupervised_masked from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:19Z` wiki-enrich: enriched paper:hou2023_graphmae2_decodingenhanced_masked from arxiv-api-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:hu2025_mitigating_degree_bias from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:ju2024_towards_graph_contrastive from page-abstract-fallback (filled 10/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:ko2023_universal_graph_contrastive from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:li2022_let_invariant_rationale from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:li2024_edge_contrastive_learning from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:li2025_uncertaintyguided_graph_contrastive from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:lin2023_gcensor_graph_contrastive from primary-web-abstract (filled 9/10 sections)
+- `2026-06-20T18:46:20Z` wiki-enrich: enriched paper:micheli2023_addressing_heterophily_node from page-abstract-fallback (filled 9/10 sections)
+- `2026-06-20T18:46:21Z` wiki-enrich: enriched paper:mo2022_simple_unsupervised_graph from primary-web-abstract (filled 9/10 sections)

@@ -1,0 +1,88 @@
+{
+  "mode": "train",
+  "run_id": "PROBESKETCH-M0_squirrel_s0_best_single_basis_block_lr",
+  "dataset": "squirrel",
+  "variant": "best_single_basis_block_lr",
+  "split_id": 0,
+  "seed": 0,
+  "epochs": 0,
+  "device": "cuda:0",
+  "num_nodes": 5201,
+  "num_edges": 396706,
+  "num_features": 2089,
+  "basis_dim": 10448,
+  "num_classes": 5,
+  "embedding_dim": 2089,
+  "method": "ProbeSketch-SSL",
+  "variant_family": "baseline",
+  "uses_ground_truth_labels_for_eval": true,
+  "uses_labels_for_training": false,
+  "uses_labels_for_model_selection": true,
+  "true_label_usage": "final logistic-regression evaluation plus validation selection for oracle single-block baseline",
+  "basis_preprocessing": "row-normalized graph propagations with per-block dense standardization; AX/A^2X/PPRX are normalized signal bases, not raw matrix powers",
+  "nan_detected": false,
+  "selected_block_by_val": "a2x",
+  "single_block_rows": [
+    {
+      "block": "x",
+      "train_acc": 0.9875801282051282,
+      "val_acc": 0.28305288461538464,
+      "test_acc": 0.3016330451488953,
+      "test_macro_f1": 0.3013508976236141,
+      "dim": 2089
+    },
+    {
+      "block": "ax",
+      "train_acc": 0.9987980769230769,
+      "val_acc": 0.5024038461538461,
+      "test_acc": 0.5148895292987512,
+      "test_macro_f1": 0.516462171505811,
+      "dim": 2089
+    },
+    {
+      "block": "a2x",
+      "train_acc": 0.9751602564102564,
+      "val_acc": 0.5546875,
+      "test_acc": 0.5696445725264169,
+      "test_macro_f1": 0.5692550139576166,
+      "dim": 2089
+    },
+    {
+      "block": "pprx",
+      "train_acc": 0.9967948717948718,
+      "val_acc": 0.2926682692307692,
+      "test_acc": 0.30547550432276654,
+      "test_macro_f1": 0.304808499961384,
+      "dim": 2089
+    },
+    {
+      "block": "x_minus_ax",
+      "train_acc": 0.9987980769230769,
+      "val_acc": 0.42728365384615385,
+      "test_acc": 0.42459173871277617,
+      "test_macro_f1": 0.42505367777955294,
+      "dim": 2089
+    },
+    {
+      "block": "degree",
+      "train_acc": 0.24599358974358973,
+      "val_acc": 0.27283653846153844,
+      "test_acc": 0.24879923150816521,
+      "test_macro_f1": 0.1963711211819176,
+      "dim": 3
+    }
+  ],
+  "selection_metric": "val_acc",
+  "control_family": "best_single_basis_block",
+  "train_acc": 0.9751602564102564,
+  "z_dim": 2089,
+  "z_var_mean": 1.0,
+  "z_l2_mean": 38.26663589477539,
+  "val_acc": 0.5546875,
+  "test_acc": 0.5696445725264169,
+  "test_macro_f1": 0.5692550139576166,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python3 /root/autodl-tmp/NEW_GCL/experiments/probesketch_ssl/probesketch_ssl_pilot.py --mode train --dataset squirrel --variant best_single_basis_block_lr --split_id 0 --seed 0 --epochs 20 --ae_epochs 30 --hidden_dim 256 --final_dim 512 --ablation_dim 512 --probe_dim 256 --num_anchors 256 --num_blockdrop_views 8 --min_keep_blocks 3 --proj_dim 256 --dropout 0.1 --lr 0.001 --weight_decay 1e-05 --ppr_steps 8 --ppr_alpha 0.2 --lambda_probe 1.0 --lambda_rank 1.0 --lambda_vic 0.1 --lambda_var 1.0 --lambda_cov 0.04 --rank_temp 0.2 --grad_clip 5.0 --output experiments/probesketch_ssl/results/gate0_20260621_m0/PROBESKETCH-M0_squirrel_s0_best_single_basis_block_lr.json --device cuda:0 --run_id PROBESKETCH-M0_squirrel_s0_best_single_basis_block_lr",
+  "stdout_tail": "{\n  \"mode\": \"train\",\n  \"run_id\": \"PROBESKETCH-M0_squirrel_s0_best_single_basis_block_lr\",\n  \"dataset\": \"squirrel\",\n  \"variant\": \"best_single_basis_block_lr\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"epochs\": 0,\n  \"device\": \"cuda:0\",\n  \"num_nodes\": 5201,\n  \"num_edges\": 396706,\n  \"num_features\": 2089,\n  \"basis_dim\": 10448,\n  \"num_classes\": 5,\n  \"embedding_dim\": 2089,\n  \"method\": \"ProbeSketch-SSL\",\n  \"variant_family\": \"baseline\",\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"uses_labels_for_training\": false,\n  \"uses_labels_for_model_selection\": true,\n  \"true_label_usage\": \"final logistic-regression evaluation plus validation selection for oracle single-block baseline\",\n  \"basis_preprocessing\": \"row-normalized graph propagations with per-block dense standardization; AX/A^2X/PPRX are normalized signal bases, not raw matrix powers\",\n  \"nan_detected\": false,\n  \"selected_block_by_val\": \"a2x\",\n  \"single_block_rows\": [\n    {\n      \"block\": \"x\",\n      \"train_acc\": 0.9875801282051282,\n      \"val_acc\": 0.28305288461538464,\n      \"test_acc\": 0.3016330451488953,\n      \"test_macro_f1\": 0.3013508976236141,\n      \"dim\": 2089\n    },\n    {\n      \"block\": \"ax\",\n      \"train_acc\": 0.9987980769230769,\n      \"val_acc\": 0.5024038461538461,\n      \"test_acc\": 0.5148895292987512,\n      \"test_macro_f1\": 0.516462171505811,\n      \"dim\": 2089\n    },\n    {\n      \"block\": \"a2x\",\n      \"train_acc\": 0.9751602564102564,\n      \"val_acc\": 0.5546875,\n      \"test_acc\": 0.5696445725264169,\n      \"test_macro_f1\": 0.5692550139576166,\n      \"dim\": 2089\n    },\n    {\n      \"block\": \"pprx\",\n      \"train_acc\": 0.9967948717948718,\n      \"val_acc\": 0.2926682692307692,\n      \"test_acc\": 0.30547550432276654,\n      \"test_macro_f1\": 0.304808499961384,\n      \"dim\": 2089\n    },\n    {\n      \"block\": \"x_minus_ax\",\n      \"train_acc\": 0.9987980769230769,\n      \"val_acc\": 0.42728365384615385,\n      \"test_acc\": 0.42459173871277617,\n      \"test_macro_f1\": 0.42505367777955294,\n      \"dim\": 2089\n    },\n    {\n      \"block\": \"degree\",\n      \"train_acc\": 0.24599358974358973,\n      \"val_acc\": 0.27283653846153844,\n      \"test_acc\": 0.24879923150816521,\n      \"test_macro_f1\": 0.1963711211819176,\n      \"dim\": 3\n    }\n  ],\n  \"selection_metric\": \"val_acc\",\n  \"control_family\": \"best_single_basis_block\",\n  \"train_acc\": 0.9751602564102564,\n  \"z_dim\": 2089,\n  \"z_var_mean\": 1.0,\n  \"z_l2_mean\": 38.26663589477539,\n  \"val_acc\": 0.5546875,\n  \"test_acc\": 0.5696445725264169,\n  \"test_macro_f1\": 0.5692550139576166\n}",
+  "wall_sec": 23.153689643368125
+}

@@ -1,0 +1,17 @@
+{
+  "dataset": "actor",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 7600,
+  "original_edges": 53318,
+  "candidate_edges": 254046,
+  "semantic_edges": 1618,
+  "suspicious_edges": 21884,
+  "semantic_label_consistency": 0.24845488369464874,
+  "avg_semantic_degree": 0.21289473684210528,
+  "run_id": "R003_actor",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/acr_gcl/acr_gcl_pilot.py --mode candidate_sanity --dataset actor --split_id 0 --seed 0 --output experiments/acr_gcl/results/bridge_m0_m1_20260620_065301/R003_actor.json --device cuda:0 --run_id R003_actor",
+  "stdout_tail": "{\n  \"dataset\": \"actor\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 7600,\n  \"original_edges\": 53318,\n  \"candidate_edges\": 254046,\n  \"semantic_edges\": 1618,\n  \"suspicious_edges\": 21884,\n  \"semantic_label_consistency\": 0.24845488369464874,\n  \"avg_semantic_degree\": 0.21289473684210528,\n  \"run_id\": \"R003_actor\"\n}",
+  "wall_sec": 7.550495157018304
+}

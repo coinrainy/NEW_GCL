@@ -1,0 +1,19 @@
+{
+  "mode": "data_sanity",
+  "dataset": "chameleon",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2277,
+  "num_edges": 62742,
+  "num_features": 2325,
+  "num_classes": 5,
+  "train_size": 1092,
+  "val_size": 729,
+  "test_size": 456,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "GSC-R001_chameleon",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/gsc_gcl_pilot.py --mode data_sanity --dataset chameleon --split_id 0 --seed 0 --output /root/autodl-tmp/NEW_GCL/experiments/gsc_gcl/results/gate0_20260620_123118/GSC-R001_chameleon.json --device cuda:0 --run_id GSC-R001_chameleon",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"chameleon\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2277,\n  \"num_edges\": 62742,\n  \"num_features\": 2325,\n  \"num_classes\": 5,\n  \"train_size\": 1092,\n  \"val_size\": 729,\n  \"test_size\": 456,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"GSC-R001_chameleon\"\n}",
+  "wall_sec": 4.471109984442592
+}

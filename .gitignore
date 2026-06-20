@@ -1,0 +1,51 @@
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and editor state
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# ARIS/Codex transient traces
+.agents/skills/
+.aris/meta/
+.aris/tmp/
+.aris/traces/
+
+# External baseline checkouts and generated baseline artifacts.
+# Keep lightweight summaries under baselines/*.md, *.csv, *.xlsx, and baselines/tools/.
+baselines/BGRL/
+baselines/DGI/
+baselines/EDA-GCL/
+baselines/EPAGCL/
+baselines/GCA/
+baselines/GRACE/
+baselines/GRASS/
+baselines/MVGRL/
+baselines/PolyGCL/
+baselines/datasets/
+baselines/run_logs/
+baselines/dataset_splits/
+
+# Large local experiment artifacts
+**/data/
+**/datasets/
+**/cache/
+**/runs/
+**/weights/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Logs can be huge; keep curated markdown/csv/xlsx summaries instead.
+*.log
+*.out
+*.err

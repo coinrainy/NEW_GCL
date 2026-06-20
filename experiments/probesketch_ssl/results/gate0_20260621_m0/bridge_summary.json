@@ -1,0 +1,69 @@
+{
+  "results_dir": "experiments/probesketch_ssl/results/gate0_20260621_m0",
+  "stage": "m0",
+  "device": "cuda:0",
+  "num_rows": 40,
+  "verdict": {
+    "verdict": "M0-PASS",
+    "reason": "M0 completed. Macro concat=0.6058, pca512=0.4857 (gap 12.009 pp), ae256=0.5421 (gap 6.362 pp).",
+    "macro_basis_concat_lr": 0.6057707914835173,
+    "macro_basis_pca_512_lr": 0.4856762061093963,
+    "macro_basis_autoencoder_256_lr": 0.5421474102274398,
+    "macro_gap_concat_minus_pca512_pp": 12.0094585374121,
+    "macro_gap_concat_minus_ae_pp": 6.362338125607748,
+    "datasets_pca512_within_0_3pp": 1,
+    "dataset_summary": [
+      {
+        "dataset": "cora",
+        "raw_x_lr": 0.5479704797047971,
+        "basis_concat_lr": 0.8210332103321033,
+        "basis_pca_512_lr": 0.6042435424354243,
+        "basis_autoencoder_256_lr": 0.7804428044280443,
+        "best_single_basis_block_lr": 0.8288745387453874,
+        "gap_concat_minus_pca512_pp": 21.678966789667896,
+        "gap_concat_minus_ae_pp": 4.059040590405905
+      },
+      {
+        "dataset": "citeseer",
+        "raw_x_lr": 0.6660377358490566,
+        "basis_concat_lr": 0.6849056603773584,
+        "basis_pca_512_lr": 0.48603773584905663,
+        "basis_autoencoder_256_lr": 0.5784905660377359,
+        "best_single_basis_block_lr": 0.6577358490566038,
+        "gap_concat_minus_pca512_pp": 19.886792452830182,
+        "gap_concat_minus_ae_pp": 10.64150943396226
+      },
+      {
+        "dataset": "actor",
+        "raw_x_lr": 0.3519736842105263,
+        "basis_concat_lr": 0.2822368421052632,
+        "basis_pca_512_lr": 0.30394736842105263,
+        "basis_autoencoder_256_lr": 0.30657894736842106,
+        "best_single_basis_block_lr": 0.34210526315789475,
+        "gap_concat_minus_pca512_pp": -2.171052631578946,
+        "gap_concat_minus_ae_pp": -2.4342105263157885
+      },
+      {
+        "dataset": "chameleon",
+        "raw_x_lr": 0.43859649122807015,
+        "basis_concat_lr": 0.6864035087719298,
+        "basis_pca_512_lr": 0.5701754385964912,
+        "basis_autoencoder_256_lr": 0.6052631578947368,
+        "best_single_basis_block_lr": 0.6622807017543859,
+        "gap_concat_minus_pca512_pp": 11.622807017543856,
+        "gap_concat_minus_ae_pp": 8.114035087719296
+      },
+      {
+        "dataset": "squirrel",
+        "raw_x_lr": 0.33525456292026895,
+        "basis_concat_lr": 0.5542747358309318,
+        "basis_pca_512_lr": 0.46397694524495675,
+        "basis_autoencoder_256_lr": 0.4399615754082613,
+        "best_single_basis_block_lr": 0.5696445725264169,
+        "gap_concat_minus_pca512_pp": 9.029779058597503,
+        "gap_concat_minus_ae_pp": 11.431316042267047
+      }
+    ]
+  },
+  "next_command": "python experiments/probesketch_ssl/run_gate0_m0_m1.py --stage m1 --results_dir experiments/probesketch_ssl/results/gate0_20260621_m0 --device cuda:0 --resume"
+}

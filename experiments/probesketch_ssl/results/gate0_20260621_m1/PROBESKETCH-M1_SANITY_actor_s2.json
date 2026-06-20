@@ -1,0 +1,20 @@
+{
+  "mode": "data_sanity",
+  "dataset": "actor",
+  "split_id": 2,
+  "seed": 2,
+  "num_nodes": 7600,
+  "num_edges": 53318,
+  "num_features": 932,
+  "num_classes": 5,
+  "train_size": 3648,
+  "val_size": 2432,
+  "test_size": 1520,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "PROBESKETCH-M1_SANITY_actor_s2",
+  "uses_labels_for_training": false,
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python3 /root/autodl-tmp/NEW_GCL/experiments/probesketch_ssl/probesketch_ssl_pilot.py --mode data_sanity --dataset actor --split_id 2 --seed 2 --output experiments/probesketch_ssl/results/gate0_20260621_m1/PROBESKETCH-M1_SANITY_actor_s2.json --device cuda:0 --run_id PROBESKETCH-M1_SANITY_actor_s2",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"actor\",\n  \"split_id\": 2,\n  \"seed\": 2,\n  \"num_nodes\": 7600,\n  \"num_edges\": 53318,\n  \"num_features\": 932,\n  \"num_classes\": 5,\n  \"train_size\": 3648,\n  \"val_size\": 2432,\n  \"test_size\": 1520,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"PROBESKETCH-M1_SANITY_actor_s2\",\n  \"uses_labels_for_training\": false\n}",
+  "wall_sec": 6.125214595347643
+}

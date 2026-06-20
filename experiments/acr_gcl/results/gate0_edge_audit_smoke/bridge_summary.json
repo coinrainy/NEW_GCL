@@ -1,0 +1,10 @@
+{
+  "results_dir": "experiments/acr_gcl/results/gate0_edge_audit_smoke",
+  "scope": "Gate 0 G0-R004 to G0-R009 only; no M2/M3",
+  "num_runs": 14,
+  "completed": 14,
+  "summary_csv": "experiments/acr_gcl/results/gate0_edge_audit_smoke/summary.csv",
+  "group_summary_csv": "experiments/acr_gcl/results/gate0_edge_audit_smoke/group_summary.csv",
+  "score_bins_csv": "experiments/acr_gcl/results/gate0_edge_audit_smoke/score_bins.csv",
+  "analysis_json": "experiments/acr_gcl/results/gate0_edge_audit_smoke/G0-R009_analysis.json"
+}

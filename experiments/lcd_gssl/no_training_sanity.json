@@ -1,0 +1,238 @@
+{
+  "config": {
+    "datasets": [
+      "cora",
+      "citeseer",
+      "actor",
+      "chameleon",
+      "squirrel"
+    ],
+    "k": 32,
+    "pca_dim": 128,
+    "seed": 0,
+    "split_id": 0
+  },
+  "note": "No-training LCD-GSSL sanity probe; labels used only for LR evaluation.",
+  "rows": [
+    {
+      "dataset": "cora",
+      "dim": 1433,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.5479704797047971,
+      "test_macro_f1": 0.43018157367157234,
+      "val_acc": 0.5259259259259259,
+      "variant": "raw_x_lr"
+    },
+    {
+      "dataset": "cora",
+      "dim": 7168,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.8210332103321033,
+      "test_macro_f1": 0.8088829841169826,
+      "val_acc": 0.8,
+      "variant": "basis_concat_lr"
+    },
+    {
+      "dataset": "cora",
+      "dim": 32,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.6236162361623616,
+      "test_macro_f1": 0.5865235445601151,
+      "val_acc": 0.6148148148148148,
+      "variant": "block_onehot_lr"
+    },
+    {
+      "dataset": "cora",
+      "dim": 96,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.6420664206642066,
+      "test_macro_f1": 0.6024996285330122,
+      "val_acc": 0.6296296296296297,
+      "variant": "compat_feature_lr"
+    },
+    {
+      "dataset": "citeseer",
+      "dim": 3703,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.6660377358490566,
+      "test_macro_f1": 0.5736415527485852,
+      "val_acc": 0.6706948640483383,
+      "variant": "raw_x_lr"
+    },
+    {
+      "dataset": "citeseer",
+      "dim": 18518,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.6849056603773584,
+      "test_macro_f1": 0.6466504472252254,
+      "val_acc": 0.7311178247734139,
+      "variant": "basis_concat_lr"
+    },
+    {
+      "dataset": "citeseer",
+      "dim": 32,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.3781132075471698,
+      "test_macro_f1": 0.32001397249021474,
+      "val_acc": 0.41389728096676737,
+      "variant": "block_onehot_lr"
+    },
+    {
+      "dataset": "citeseer",
+      "dim": 96,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.4358490566037736,
+      "test_macro_f1": 0.38857502879285843,
+      "val_acc": 0.4773413897280967,
+      "variant": "compat_feature_lr"
+    },
+    {
+      "dataset": "actor",
+      "dim": 932,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.3519736842105263,
+      "test_macro_f1": 0.32931270270565693,
+      "val_acc": 0.35238486842105265,
+      "variant": "raw_x_lr"
+    },
+    {
+      "dataset": "actor",
+      "dim": 4663,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.2802631578947368,
+      "test_macro_f1": 0.2687266475320248,
+      "val_acc": 0.3104440789473684,
+      "variant": "basis_concat_lr"
+    },
+    {
+      "dataset": "actor",
+      "dim": 32,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.27039473684210524,
+      "test_macro_f1": 0.161479496679997,
+      "val_acc": 0.2734375,
+      "variant": "block_onehot_lr"
+    },
+    {
+      "dataset": "actor",
+      "dim": 96,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.2657894736842105,
+      "test_macro_f1": 0.20096960871050906,
+      "val_acc": 0.2631578947368421,
+      "variant": "compat_feature_lr"
+    },
+    {
+      "dataset": "chameleon",
+      "dim": 2325,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.43859649122807015,
+      "test_macro_f1": 0.4325705396032923,
+      "val_acc": 0.46364883401920437,
+      "variant": "raw_x_lr"
+    },
+    {
+      "dataset": "chameleon",
+      "dim": 11628,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.6864035087719298,
+      "test_macro_f1": 0.6857499252715467,
+      "val_acc": 0.6995884773662552,
+      "variant": "basis_concat_lr"
+    },
+    {
+      "dataset": "chameleon",
+      "dim": 32,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.30701754385964913,
+      "test_macro_f1": 0.2508599122111594,
+      "val_acc": 0.35253772290809327,
+      "variant": "block_onehot_lr"
+    },
+    {
+      "dataset": "chameleon",
+      "dim": 96,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.3706140350877193,
+      "test_macro_f1": 0.3576480989372285,
+      "val_acc": 0.3895747599451303,
+      "variant": "compat_feature_lr"
+    },
+    {
+      "dataset": "squirrel",
+      "dim": 2089,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.33525456292026895,
+      "test_macro_f1": 0.32895751616657887,
+      "val_acc": 0.32632211538461536,
+      "variant": "raw_x_lr"
+    },
+    {
+      "dataset": "squirrel",
+      "dim": 10448,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.5523535062439962,
+      "test_macro_f1": 0.5477030269677613,
+      "val_acc": 0.5306490384615384,
+      "variant": "basis_concat_lr"
+    },
+    {
+      "dataset": "squirrel",
+      "dim": 32,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.2574447646493756,
+      "test_macro_f1": 0.19594017094017097,
+      "val_acc": 0.23016826923076922,
+      "variant": "block_onehot_lr"
+    },
+    {
+      "dataset": "squirrel",
+      "dim": 96,
+      "seed": 0,
+      "split_id": 0,
+      "test_acc": 0.3045148895292987,
+      "test_macro_f1": 0.3009453566298971,
+      "val_acc": 0.3034855769230769,
+      "variant": "compat_feature_lr"
+    }
+  ],
+  "summary": {
+    "deltas_vs_basis_concat": {
+      "actor:block_onehot_lr-basis_concat_lr": -0.009868421052631582,
+      "actor:compat_feature_lr-basis_concat_lr": -0.014473684210526305,
+      "chameleon:block_onehot_lr-basis_concat_lr": -0.37938596491228066,
+      "chameleon:compat_feature_lr-basis_concat_lr": -0.3157894736842105,
+      "citeseer:block_onehot_lr-basis_concat_lr": -0.30679245283018863,
+      "citeseer:compat_feature_lr-basis_concat_lr": -0.24905660377358485,
+      "cora:block_onehot_lr-basis_concat_lr": -0.1974169741697417,
+      "cora:compat_feature_lr-basis_concat_lr": -0.1789667896678967,
+      "squirrel:block_onehot_lr-basis_concat_lr": -0.29490874159462055,
+      "squirrel:compat_feature_lr-basis_concat_lr": -0.24783861671469742
+    },
+    "variant_mean_test_acc": {
+      "basis_concat_lr": 0.6049918087240249,
+      "block_onehot_lr": 0.3673172978121323,
+      "compat_feature_lr": 0.4037667751138418,
+      "raw_x_lr": 0.46796659078254377
+    }
+  }
+}

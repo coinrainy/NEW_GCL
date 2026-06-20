@@ -1,0 +1,7 @@
+{
+  "verdict": "M0-SANITY-PASS",
+  "reason": "M0 completed 2/2 data checks and 16/16 train/eval runs.",
+  "dataset_summary": [],
+  "pairs": [],
+  "next_command": "python experiments/rawsafe_trail/run_gate0_m0_m1.py --stage m1 --results_dir experiments/rawsafe_trail/results/m0_code_smoke_v2 --device cuda:0 --resume"
+}

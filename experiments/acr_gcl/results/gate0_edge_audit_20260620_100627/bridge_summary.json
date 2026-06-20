@@ -1,0 +1,10 @@
+{
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627",
+  "scope": "Gate 0 G0-R004 to G0-R009 only; no M2/M3",
+  "num_runs": 42,
+  "completed": 42,
+  "summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/summary.csv",
+  "group_summary_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/group_summary.csv",
+  "score_bins_csv": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/score_bins.csv",
+  "analysis_json": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_edge_audit_20260620_100627/G0-R009_analysis.json"
+}

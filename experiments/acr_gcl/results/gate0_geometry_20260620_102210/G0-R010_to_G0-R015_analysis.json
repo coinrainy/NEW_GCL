@@ -1,0 +1,110 @@
+{
+  "run_id": "G0-R010_to_G0-R015_analysis",
+  "scope": "Gate 0 geometry diagnostics only: G0-R010 to G0-R015",
+  "results_dir": "/root/autodl-tmp/NEW_GCL/experiments/acr_gcl/results/gate0_geometry_20260620_102210",
+  "num_runs": 30,
+  "completed": 30,
+  "dataset_verdicts": {
+    "actor": {
+      "highest_accuracy_config": "single_x",
+      "highest_accuracy_mean": 0.2719298245614035,
+      "highest_knn_purity_config": "single_g",
+      "highest_knn_purity_mean": 0.23579482237497965,
+      "best_control_accuracy_config": "single_x",
+      "best_control_accuracy_mean": 0.2719298245614035,
+      "soft_gate_accuracy_mean": 0.26403508771929823,
+      "soft_gate_knn_purity_mean": 0.23035495976607004,
+      "soft_gate_self_confirmation_mean": 0.07033248742421468,
+      "soft_gate_endpoint_diff_cosine_mean": 0.8197687864303589,
+      "soft_topk_accuracy_mean": 0.26535087719298245,
+      "soft_topk_knn_purity_mean": 0.23301530381043753,
+      "soft_topk_self_confirmation_mean": 0.06853140021363895,
+      "soft_topk_endpoint_diff_cosine_mean": 0.7678144375483195
+    },
+    "chameleon": {
+      "highest_accuracy_config": "emb_knn",
+      "highest_accuracy_mean": 0.31725146198830406,
+      "highest_knn_purity_config": "single_g",
+      "highest_knn_purity_mean": 0.5437053640683492,
+      "best_control_accuracy_config": "emb_knn",
+      "best_control_accuracy_mean": 0.31725146198830406,
+      "soft_gate_accuracy_mean": 0.3084795321637427,
+      "soft_gate_knn_purity_mean": 0.5379322568575541,
+      "soft_gate_self_confirmation_mean": 0.44374801715215045,
+      "soft_gate_endpoint_diff_cosine_mean": 0.9317614436149597,
+      "soft_topk_accuracy_mean": 0.28728070175438597,
+      "soft_topk_knn_purity_mean": 0.5374964872996012,
+      "soft_topk_self_confirmation_mean": 0.34655394156773883,
+      "soft_topk_endpoint_diff_cosine_mean": 0.8636938134829203
+    }
+  },
+  "correlations_spearman": {
+    "self_confirmation_vs_semantic_purity": {
+      "spearman": 0.3751949829325619,
+      "n": 30
+    },
+    "self_confirmation_vs_test_acc": {
+      "spearman": 0.28520547454771167,
+      "n": 30
+    },
+    "semantic_purity_vs_test_acc": {
+      "spearman": 0.7046239598055507,
+      "n": 30
+    },
+    "semantic_purity_vs_final_knn_purity": {
+      "spearman": 0.7657540334154781,
+      "n": 30
+    },
+    "endpoint_diff_cosine_vs_test_acc": {
+      "spearman": 0.21373712378282841,
+      "n": 30
+    }
+  },
+  "per_dataset_correlations_spearman": {
+    "actor": {
+      "self_confirmation_vs_semantic_purity": {
+        "spearman": -0.358425241366327,
+        "n": 15
+      },
+      "self_confirmation_vs_test_acc": {
+        "spearman": -0.08407884652013047,
+        "n": 15
+      },
+      "semantic_purity_vs_test_acc": {
+        "spearman": 0.35727167093521467,
+        "n": 15
+      },
+      "semantic_purity_vs_final_knn_purity": {
+        "spearman": -0.42294178481226585,
+        "n": 15
+      },
+      "endpoint_diff_cosine_vs_test_acc": {
+        "spearman": 0.0017889116280878825,
+        "n": 15
+      }
+    },
+    "chameleon": {
+      "self_confirmation_vs_semantic_purity": {
+        "spearman": 0.810041045487899,
+        "n": 15
+      },
+      "self_confirmation_vs_test_acc": {
+        "spearman": 0.3641292216920939,
+        "n": 15
+      },
+      "semantic_purity_vs_test_acc": {
+        "spearman": 0.3564357879497554,
+        "n": 15
+      },
+      "semantic_purity_vs_final_knn_purity": {
+        "spearman": 0.5376378620494904,
+        "n": 15
+      },
+      "endpoint_diff_cosine_vs_test_acc": {
+        "spearman": 0.22242376103359426,
+        "n": 15
+      }
+    }
+  },
+  "note": "标签只用于训练后诊断和 linear eval，不参与边构造、对比损失或配置自动选择。 final_semantic_endpoint_diff_edge_cosine_mean 越高表示跨类语义边端点在表示空间越近，通常是负向信号。 本批次按用户要求只跑 Actor/Chameleon，Squirrel 正例参照暂缓。 emb_knn 的 epoch0 endpoint 诊断使用 x_repr 初始边，最终指标仍使用刷新后的 embedding 边。"
+}

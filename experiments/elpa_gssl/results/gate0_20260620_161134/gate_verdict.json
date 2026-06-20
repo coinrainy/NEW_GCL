@@ -1,0 +1,30 @@
+{
+  "verdict": "M0-SANITY-FAIL",
+  "reason": "M0 sanity failed: actor elpa_full below raw_x by -7.829 pp; actor random_episode_labels within 0.5 pp of best real episode system; actor random_episode_labels not clearly worse than elpa_full",
+  "dataset_summary": [
+    {
+      "dataset": "cora",
+      "runs": 1,
+      "elpa_full_acc": 0.7735239852398524,
+      "raw_x_acc": 0.5479704797047971,
+      "random_episode_labels_acc": 0.7301660516605166,
+      "real_episode_best_acc": 0.7933579335793358,
+      "delta_elpa_vs_raw_pp": 22.555350553505537,
+      "delta_elpa_vs_random_pp": 4.335793357933582,
+      "solver_failures": 0
+    },
+    {
+      "dataset": "actor",
+      "runs": 1,
+      "elpa_full_acc": 0.2736842105263158,
+      "raw_x_acc": 0.3519736842105263,
+      "random_episode_labels_acc": 0.27828947368421053,
+      "real_episode_best_acc": 0.2802631578947368,
+      "delta_elpa_vs_raw_pp": -7.828947368421052,
+      "delta_elpa_vs_random_pp": -0.46052631578947234,
+      "solver_failures": 0
+    }
+  ],
+  "pairs": [],
+  "next_command": "[$idea-discovery](/root/aris_repo/skills/skills-codex/idea-discovery/SKILL.md) ELPA-GSSL M0 sanity 失败后，停止该路线并切换到新的图节点分类正向方法 idea。"
+}

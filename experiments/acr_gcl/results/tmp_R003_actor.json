@@ -1,0 +1,12 @@
+{
+  "dataset": "actor",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 7600,
+  "original_edges": 53318,
+  "candidate_edges": 254046,
+  "semantic_edges": 1618,
+  "suspicious_edges": 21884,
+  "semantic_label_consistency": 0.24845488369464874,
+  "avg_semantic_degree": 0.21289473684210528
+}

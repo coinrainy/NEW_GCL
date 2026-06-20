@@ -1,0 +1,19 @@
+{
+  "mode": "data_sanity",
+  "dataset": "cora",
+  "split_id": 0,
+  "seed": 0,
+  "num_nodes": 2708,
+  "num_edges": 10556,
+  "num_features": 1433,
+  "num_classes": 7,
+  "train_size": 270,
+  "val_size": 270,
+  "test_size": 2168,
+  "uses_ground_truth_labels_for_eval": true,
+  "run_id": "RST-M0_SANITY_cora_s0",
+  "returncode": 0,
+  "command": "/root/miniconda3/bin/python /root/autodl-tmp/NEW_GCL/experiments/rawsafe_trail/rawsafe_trail_pilot.py --mode data_sanity --dataset cora --split_id 0 --seed 0 --output experiments/rawsafe_trail/results/m0_code_smoke/RST-M0_SANITY_cora_s0.json --device cuda:0 --run_id RST-M0_SANITY_cora_s0",
+  "stdout_tail": "{\n  \"mode\": \"data_sanity\",\n  \"dataset\": \"cora\",\n  \"split_id\": 0,\n  \"seed\": 0,\n  \"num_nodes\": 2708,\n  \"num_edges\": 10556,\n  \"num_features\": 1433,\n  \"num_classes\": 7,\n  \"train_size\": 270,\n  \"val_size\": 270,\n  \"test_size\": 2168,\n  \"uses_ground_truth_labels_for_eval\": true,\n  \"run_id\": \"RST-M0_SANITY_cora_s0\"\n}",
+  "wall_sec": 5.778184317052364
+}
